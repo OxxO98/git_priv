@@ -1,0 +1,2634 @@
+{
+  "source": {
+    "name": "MAFF Geographical Indication (GI) registered products",
+    "authority": "農林水産省",
+    "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/",
+    "license": "出典明記による二次利用可 (政府標準利用規約 2.0 / CC BY 4.0 互換)"
+  },
+  "records": [
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 1,
+      "name_ja": "あおもりカシス",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "東青地域(青森県青森市、青森県東津軽郡平内町、青森県東津軽郡今別町、青森県東津軽郡蓬田村、青森県東津軽郡外ヶ浜町)",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県青森市栄町2丁目4番6号 2階あおもりカシスの会公式ページ",
+      "characteristics_ja": "品種は「あおもりカシス」。さわやかな酸味や独特の芳香があり、アントシアニンも豊富。完熟したものから選別し、全て手摘みで収穫。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0001/index.html",
+      "fetched_at": "2026-11-16T14:00:11.024Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 2,
+      "name_ja": "但馬牛",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "兵庫県内",
+      "prefecture_codes": [
+        "28"
+      ],
+      "producer_group": "兵庫県神戸市西区玉津町居住88番神戸肉流通推進協議会公式ページ",
+      "characteristics_ja": "兵庫県北部の但馬地方の山あいで長い歳月をかけ改良が重ねられた但馬牛を素牛として肥育し、A・B2等級以上に格付けされた枝肉であり、肉そのものが柔らかい。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0002/index.html",
+      "fetched_at": "2026-11-16T14:00:13.035Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 3,
+      "name_ja": "神戸ビーフ",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "兵庫県内",
+      "prefecture_codes": [
+        "28"
+      ],
+      "producer_group": "兵庫県神戸市西区玉津町居住88番神戸肉流通推進協議会公式ページ",
+      "characteristics_ja": "兵庫県北部の但馬地方の山あいで長い歳月をかけ改良が重ねられた但馬牛を素牛として肥育し、A・B4等級以上でBMSNo6以上に格付けされた枝肉であり、最高級の霜ふり肉。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0003/index.html",
+      "fetched_at": "2026-11-16T14:00:14.731Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 4,
+      "name_ja": "夕張メロン",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "北海道夕張市",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道夕張市沼ノ沢213番地27夕張市農業協同組合公式ページ",
+      "characteristics_ja": "果実は、内部色はオレンジ色で、繊維質が少ないことから非常に柔らかく、ジューシー。 芳醇な香りが強い「夕張キング」という品種を使用しており、糖度は10度以上。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0004/index.html",
+      "fetched_at": "2026-11-16T14:00:16.746Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 5,
+      "name_ja": "八女伝統本玉露",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "福岡県内",
+      "prefecture_codes": [
+        "40"
+      ],
+      "producer_group": "福岡県八女市本村420-1八女伝統本玉露推進協議会",
+      "characteristics_ja": "茶葉収穫前に稲わら等の天然資材で被覆することにより「覆い香」といわれる香気成分の含有量が高い茶葉が生産される。味は濃厚で非常にうま味が強く、「まろやか」で「こく」がある。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0005/index.html",
+      "fetched_at": "2026-11-16T14:00:18.767Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 6,
+      "name_ja": "江戸崎かぼちゃ",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "茨城県稲敷市及び牛久市桂町",
+      "prefecture_codes": [
+        "08"
+      ],
+      "producer_group": "茨城県稲敷市江戸崎甲3016番地の3稲敷農業協同組合公式ページ",
+      "characteristics_ja": "完熟で収穫を行うため、ほくほくとした食感で甘味がある。果皮の緑色が濃く、質感がゴツゴツしており、果肉色は濃いオレンジ色。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0006/index.html",
+      "fetched_at": "2026-11-16T14:00:20.799Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 7,
+      "name_ja": "鹿児島の壺造り黒酢",
+      "registration_date": "平成27年12月22日",
+      "production_area_text": "鹿児島県霧島市福山町及び隼人町",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県鹿児島市上之園町21番地15鹿児島県天然つぼづくり米酢協議会",
+      "characteristics_ja": "屋外に並べた壺を使って仕込み発酵するという独特な製法による米黒酢。発酵に6か月以上、熟成に6か月以上の長期熟成から生まれる特有の香りとまろやかな酸味。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0007/index.html",
+      "fetched_at": "2026-11-16T14:00:22.829Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 8,
+      "name_ja": "くまもと県産い草",
+      "registration_date": "平成28年2月2日",
+      "production_area_text": "熊本県八代市、熊本県八代郡氷川町、熊本県宇城市",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県八代市西片町1525-1八代地域農業協同組合公式ページ熊本県宇城市松橋町久具302-2熊本宇城農業協同組合公式ページ",
+      "characteristics_ja": "茎長が長く畳表の製織に適した熊本県優良指定品種（ひのみどり、夕凪、ひのはるか、涼風）を用い、伝統的な「泥染め」製法により光沢や色調を整えた良質ないぐさ。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0008/index.html",
+      "fetched_at": "2026-11-16T14:00:24.845Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 9,
+      "name_ja": "くまもと県産い草畳表",
+      "registration_date": "平成28年2月2日",
+      "production_area_text": "熊本県八代市、熊本県八代郡氷川町、熊本県宇城市",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県八代市西片町1525-1八代地域農業協同組合公式ページ熊本県宇城市松橋町久具302-2熊本宇城農業協同組合公式ページ",
+      "characteristics_ja": "栽培から加工・製織までの行程を一貫して行い、泥染めされたいぐさを使用し、揃いの長さで製織することにより、色合いや品種特性が統一された高品質な畳表。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0009/index.html",
+      "fetched_at": "2026-11-16T14:00:26.850Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 10,
+      "name_ja": "伊予生糸",
+      "registration_date": "平成28年2月2日",
+      "production_area_text": "愛媛県西予市",
+      "prefecture_codes": [
+        "38"
+      ],
+      "producer_group": "愛媛県西予市野村町野村 8-177-1 西予市野村シルク博物館愛媛県西予市蚕糸業振興協議会",
+      "characteristics_ja": "時間をかけて丁寧に繭から糸を引き出すため、蚕がS字状に吐いて作った糸の繊維のうねりがそのまま残り、嵩高となる。また、光沢があり、ふんわりと柔らかい風合いの糸。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0010/index.html",
+      "fetched_at": "2026-11-16T14:00:28.876Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 11,
+      "name_ja": "鳥取砂丘らっきょう",
+      "registration_date": "平成28年3月10日",
+      "production_area_text": "鳥取県鳥取市福部町内の鳥取砂丘に隣接した砂丘畑",
+      "prefecture_codes": [
+        "31"
+      ],
+      "producer_group": "鳥取県鳥取市湖山町東5 丁目261 番地鳥取いなば農業協同組合公式ページ",
+      "characteristics_ja": "身が締まっているうえ、各鱗片の厚みもほぼ同一で、食感の「シャキシャキ感」が良く、らっきょうの外観が白い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0011/index.html",
+      "fetched_at": "2026-11-16T14:00:30.878Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 12,
+      "name_ja": "三輪素麺",
+      "registration_date": "平成28年3月29日",
+      "production_area_text": "奈良県全域",
+      "prefecture_codes": [
+        "29"
+      ],
+      "producer_group": "奈良県桜井市大字三輪334-6奈良県三輪素麺工業協同組合公式ページ奈良県桜井市大字芝322-2奈良県三輪素麺販売協議会",
+      "characteristics_ja": "約1300年前の奈良時代に生産が始まり、三輪地方が手延べ素麺発祥の地と伝えられている。しっかりとしたコシの強さから、伸縮性に優れており、非常に細い製麺が可能であることと、茹で上げ後の茹で伸びが抑制される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0012/index.html",
+      "fetched_at": "2026-11-16T14:00:32.896Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 13,
+      "name_ja": "市田柿",
+      "registration_date": "平成28年7月12日",
+      "production_area_text": "長野県飯田市、長野県下伊那郡ならびに長野県上伊那郡のうち飯島町および中川村",
+      "prefecture_codes": [
+        "20"
+      ],
+      "producer_group": "長野県飯田市鼎東鼎281番地みなみ信州農業協同組合公式ページ",
+      "characteristics_ja": "地域発祥の品種で、糖度が高く、小ぶりな市田柿を用いた干柿である。伝統的な方法を活かした干し上げやしっかりとした揉み込みを行うことにより、飴色で、もっちりやわらかな食感と肌理細かなブドウ糖の粉化粧をもつ。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0013/index.html",
+      "fetched_at": "2026-11-16T14:00:34.908Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 14,
+      "name_ja": "吉川ナス",
+      "registration_date": "平成28年7月12日",
+      "production_area_text": "福井県鯖江市",
+      "prefecture_codes": [
+        "18"
+      ],
+      "producer_group": "福井県鯖江市西山町13番1号（農業公社グリーンさばえ：鯖江市役所農林政策課内）鯖江市伝統野菜等栽培研究会",
+      "characteristics_ja": "吉川ナスは、光沢のある黒紫色をした直径10cmほどの大きさの楕円～やや巾着型をした、肉質が緻密な丸ナスである。水分量が多いため、火を通すととろみのある食感が生まれ、煮崩れしにくく、味が濃く大果で独特の形をしていることから、料亭やレストランで使用される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0014/index.html",
+      "fetched_at": "2026-11-16T14:00:36.948Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 16,
+      "name_ja": "山内かぶら",
+      "registration_date": "平成28年9月7日",
+      "production_area_text": "福井県三方上中郡若狭町山内",
+      "prefecture_codes": [
+        "18"
+      ],
+      "producer_group": "福井県三方上中郡若狭町山内42-12山内かぶらちゃんの会",
+      "characteristics_ja": "円錐形で肌に窪みとヒゲ根が多い。肉質は緻密で硬く、煮ても煮崩れせず、漬けると歯ごたえがある漬物に仕上がる。葉もカブ菜としての利用に適している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0016/index.html",
+      "fetched_at": "2026-11-16T14:00:38.942Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 17,
+      "name_ja": "加賀丸いも",
+      "registration_date": "平成28年9月7日",
+      "production_area_text": "石川県能美市及び石川県小松市（高堂町、野田町、一針町）",
+      "prefecture_codes": [
+        "17"
+      ],
+      "producer_group": "石川県能美市大成町リ40（JA根上内）南加賀地区丸いも生産協議会",
+      "characteristics_ja": "ソフトボール大の丸い形を特徴として、高級食材として知られるやまといも。粘り成分が多く、水分が少ないため、すりおろすと強い粘りを呈する。山芋特有の風味があり、加工食品原材料として幅広く利用されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0017/index.html",
+      "fetched_at": "2026-11-16T14:00:40.962Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 18,
+      "name_ja": "三島馬鈴薯",
+      "registration_date": "平成28年10月12日",
+      "production_area_text": "静岡県三島市の箱根西麓地域（佐野、徳倉、沢地、川原ヶ谷山田、川原ヶ谷小沢、川原ヶ谷元山中、塚原新田、市山新田、三ツ谷新田、笹原新田、山中新田、谷田台崎、玉沢） 静岡県田方郡函南町の箱根西麓地域（桑原、大竹、平井、丹那、畑、田代、軽井沢）",
+      "prefecture_codes": [
+        "22"
+      ],
+      "producer_group": "静岡県沼津市下香貫字上障子415-1富士伊豆農業協同組合公式ページ",
+      "characteristics_ja": "収穫を手堀りで行っており、風乾貯蔵や厳格な品質管理により肌目がきれいで甘みがあり、保存性が高いメークイン種のじゃがいも。その品質の高さが主要な青果市場でも評価され、同時期の他産地のメークインと比較して2割から5割程度高い単価で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0018/index.html",
+      "fetched_at": "2026-11-16T14:00:42.971Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 19,
+      "name_ja": "下関ふく",
+      "registration_date": "平成28年10月12日",
+      "production_area_text": "山口県下関市及び福岡県北九州市門司区",
+      "prefecture_codes": [
+        "35",
+        "40"
+      ],
+      "producer_group": "山口県下関市唐戸町5番50号下関唐戸魚市場仲卸協同組合公式ページ",
+      "characteristics_ja": "活かし込みにより身質が引き締まり、高い技術により高い鮮度を保ったみがき処理（除毒等）が行われているみがきふぐ（とらふぐ）。全国各地からの集荷と仲卸業者の確かな目利きにより、全国の需要者のニーズに応じた出荷が可能となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0019/index.html",
+      "fetched_at": "2026-11-16T14:00:44.959Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 20,
+      "name_ja": "能登志賀ころ柿",
+      "registration_date": "平成28年10月12日",
+      "production_area_text": "石川県羽咋郡志賀町のうち昭和45年から平成17年までの旧志賀町区域",
+      "prefecture_codes": [
+        "17"
+      ],
+      "producer_group": "石川県羽咋郡志賀町末吉新保向1番地志賀農業協同組合公式ページ",
+      "characteristics_ja": "原料に糖度が高い最勝（さいしょう）柿を使用し、甘さ、鮮やかな飴色の外観、緻密で柔らかい果肉が特徴の干柿。人手による柿もみ、ゆっくりとした干し上げなど伝統的な製法で作り続けられている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0020/index.html",
+      "fetched_at": "2026-11-16T14:00:46.650Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 21,
+      "name_ja": "十勝川西長いも",
+      "registration_date": "平成28年10月12日",
+      "production_area_text": "帯広市、芽室町、中札内村、清水町、新得町、池田町、足寄町、浦幌町、鹿追町、豊頃町",
+      "prefecture_codes": [
+        "01",
+        "22",
+        "18",
+        "20",
+        "21"
+      ],
+      "producer_group": "北海道帯広市川西町西2線61番地十勝川西長いも運営協議会",
+      "characteristics_ja": "長さが短いとっくり型で、肌・肉質ともに外観が白く褐変しにくい。歯ごたえや食感が良く、とろろにしたときの粘りも強い。海外への輸出も盛んで、海外でも高い評価を受けている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0021/index.html",
+      "fetched_at": "2026-11-16T14:00:48.680Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 22,
+      "name_ja": "くにさき七島藺表",
+      "registration_date": "平成28年12月7日",
+      "production_area_text": "大分県国東市、大分県杵築市",
+      "prefecture_codes": [
+        "44"
+      ],
+      "producer_group": "大分県国東市安岐町富清3209くにさき七島藺振興会公式ページ",
+      "characteristics_ja": "亜熱帯性の植物である七島藺を、筵と同じ製織方法で織り上げた畳表。原料、織り方の違いから、い草の畳表よりも強度が有り、自然で素朴な仕上がりとなる。独自の風合いは、関東圏を中心に人気が高い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0022/index.html",
+      "fetched_at": "2026-11-16T14:00:50.670Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 23,
+      "name_ja": "十三湖産大和しじみ",
+      "registration_date": "平成28年12月7日",
+      "production_area_text": "青森県五所川原市（十三湖を含む。）、つがる市、北津軽郡中泊町",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県五所川原市十三羽黒崎133番地十三漁業協同組合公式ページ青森県つがる市富萢町清水6番地5車力漁業協同組合",
+      "characteristics_ja": "汽水湖であり、生息環境に優れた「十三湖」で漁獲されたヤマトシジミ。しじみの出汁、旨味が良く出ることが特徴。その品質の高さと年間をとおしての安定した出荷は市場からも高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0023/index.html",
+      "fetched_at": "2026-11-16T14:00:52.694Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 24,
+      "name_ja": "連島ごぼう",
+      "registration_date": "平成28年12月7日",
+      "production_area_text": "岡山県倉敷市（水島地域並びに倉敷地域のうち西阿知及び大高）",
+      "prefecture_codes": [
+        "33"
+      ],
+      "producer_group": "岡山県倉敷市玉島八島1510番地1晴れの国岡山農業協同組合公式ページ",
+      "characteristics_ja": "川砂を主体とした畑で育てられ、肌が白くアクが少ないごぼう。肉質はやわらかで甘みがあり、筋張っていないのが特徴。洗いごぼうとして出荷するため、そのまま調理に使える。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0024/index.html",
+      "fetched_at": "2026-11-16T14:00:54.691Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 25,
+      "name_ja": "特産松阪牛",
+      "registration_date": "平成29年3月3日",
+      "production_area_text": "平成16年11月1日当時の行政区画名としての22市町村（松阪市、津市、伊勢市、久居市、香良洲町、一志町、白山町、嬉野町、美杉村、三雲町、飯南町、飯高町、多気町、明和町、大台町、勢和村、宮川村、玉城町、小俣町、大宮町、御薗村、度会町）",
+      "prefecture_codes": [
+        "24",
+        "32",
+        "10"
+      ],
+      "producer_group": "三重県松阪市殿町1340番地1松阪牛連絡協議会公式ページ",
+      "characteristics_ja": "未経産の黒毛和種の雌牛を12ヶ月齢までに兵庫県から導入し、900日以上の長期にわたり肥育。不飽和脂肪酸を多く含んでいることから脂肪が溶け出す温度が低く、きめ細やかなサシのある牛肉。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0025/index.html",
+      "fetched_at": "2026-11-16T14:00:56.693Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 26,
+      "name_ja": "米沢牛",
+      "registration_date": "平成29年3月3日",
+      "production_area_text": "山形県置賜地域（米沢市、南陽市、長井市、高畠町、川西町、飯豊町、白鷹町、小国町）",
+      "prefecture_codes": [
+        "06"
+      ],
+      "producer_group": "山形県東置賜郡川西町大字上小松978-1米沢牛銘柄推進協議会公式ページ",
+      "characteristics_ja": "品質の高さ、食味の良さにより、古くから高く評価されている。米沢牛料理を目当てに米沢を訪れる観光客も多く、米沢駅の米沢牛駅弁は120年のロングセラー。取引価格は、和牛平均と比較して2割程度高い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0026/index.html",
+      "fetched_at": "2026-11-16T14:00:58.405Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 28,
+      "name_ja": "前沢牛",
+      "registration_date": "平成29年3月3日",
+      "production_area_text": "岩手県奥州市前沢区",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県奥州市胆沢区小山字菅谷地131番地1岩手ふるさと農業協同組合公式ページ",
+      "characteristics_ja": "上質できめ細やかな霜降りで、しっとりした肉質。脂はしつこくなく上質な香りが口の中に広がり、肉が溶けるように感じられる。全国肉用牛枝肉共励会においては、全国最多となる通算6回の名誉賞（農林水産大臣賞）を受賞するなど、数々の受賞歴を有する。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0028/index.html",
+      "fetched_at": "2026-11-16T14:01:00.097Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 29,
+      "name_ja": "くろさき茶豆",
+      "registration_date": "平成29年4月21日",
+      "production_area_text": "新潟県新潟市西区黒埼地区、新潟市西区小新的場地区、新潟市西区亀貝寅明地区",
+      "prefecture_codes": [
+        "15"
+      ],
+      "producer_group": "新潟県新潟市西区木場53新潟市黒埼地区茶豆組合協議会",
+      "characteristics_ja": "明治末期に導入した茶豆から選抜された小平方茶豆に由来する独特の「色」、「香り」と味わい。一般の枝豆に比べ、莢の付きが多く、莢はやや大きく平べったい。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0029/index.html",
+      "fetched_at": "2026-11-16T14:01:02.096Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 30,
+      "name_ja": "東根さくらんぼ",
+      "registration_date": "平成29年4月21日",
+      "production_area_text": "山形県東根市及び隣接市町の一部",
+      "prefecture_codes": [
+        "06"
+      ],
+      "producer_group": "山形県東根市中央一丁目1番1号果樹王国ひがしね6次産業化推進協議会公式ページ",
+      "characteristics_ja": "栽培に適した気象や土壌、栽培方法や規格管理の徹底により、大玉で甘さと酸味のバランスに優れた食味が特徴。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0030/index.html",
+      "fetched_at": "2026-11-16T14:01:04.110Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 31,
+      "name_ja": "みやぎサーモン",
+      "registration_date": "平成29年5月26日",
+      "production_area_text": "宮城県石巻市、女川町、南三陸町、気仙沼市",
+      "prefecture_codes": [
+        "04"
+      ],
+      "producer_group": "宮城県石巻市開成1番27みやぎ銀ざけ振興協議会公式ページ",
+      "characteristics_ja": "おいしさを保つため活け締め処理を施した高鮮度な養殖ギンザケ。身にツヤと張りがあり、包丁を入れると刃をつかむような感触。生鮮で刺身で食べられるほか、生臭くなく、他の食材や様々な調理法にも合わせやすい。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0031/index.html",
+      "fetched_at": "2026-11-16T14:01:06.145Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 32,
+      "name_ja": "大館とんぶり",
+      "registration_date": "平成29年5月26日",
+      "production_area_text": "秋田県大館市",
+      "prefecture_codes": [
+        "05"
+      ],
+      "producer_group": "秋田県大館市根下戸新町7番22号あきた北農業協同組合公式ページ",
+      "characteristics_ja": "アカザ科ホウキギ属の一年草であるホウキギ（昔は茎を束ね、ほうきとして利用）の実を原料とした加工品。直径1～2mmの粒状で、味はないが、プチプチした魚の卵に感じられる食感を楽しむ食材。その食感から「畑のキャビア」などとも呼ばれる。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0032/index.html",
+      "fetched_at": "2026-11-16T14:01:08.163Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 34,
+      "name_ja": "すんき",
+      "registration_date": "平成29年5月26日",
+      "production_area_text": "長野県木曽郡木曽町、上松町、南木曽町、木祖村、王滝村、大桑村及び長野県塩尻市の一部（旧楢川村）（平成17年3月31日当時の長野県木曽郡）",
+      "prefecture_codes": [
+        "20"
+      ],
+      "producer_group": "長野県木曽郡木曽町福島2757-1すんきブランド推進協議会",
+      "characteristics_ja": "木曽郡の伝統野菜である赤蕪の茎葉等を原料に無塩で乳酸発酵させた国内外でも珍しい漬物。べっこう色で乳酸由来の酸味が特徴。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0034/index.html",
+      "fetched_at": "2026-11-16T14:01:10.149Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 35,
+      "name_ja": "新里ねぎ",
+      "registration_date": "平成29年5月26日",
+      "production_area_text": "栃木県宇都宮市新里町",
+      "prefecture_codes": [
+        "09"
+      ],
+      "producer_group": "栃木県宇都宮市新里町丙1170新里ねぎ生産組合",
+      "characteristics_ja": "軟白部が弓形に曲がった伝統野菜の曲がりねぎ。柔らかく甘みが強い。高値で取引されており、年末年始の贈答品等としても利用される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0035/index.html",
+      "fetched_at": "2026-11-16T14:01:12.154Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 36,
+      "name_ja": "田子の浦しらす",
+      "registration_date": "平成29年6月23日",
+      "production_area_text": "静岡県田子の浦沖（富士市沖・沼津市沖）",
+      "prefecture_codes": [
+        "22"
+      ],
+      "producer_group": "静岡県富士市前田字新田866-6田子の浦漁業協同組合公式ページ",
+      "characteristics_ja": "鮮度が良く、形の良い状態で水揚げされるため、透明でぷりぷりした食感が特徴。冷凍したものを解凍しても水揚げ時と区別がつかない。新鮮で身に傷が少ないため、釜揚げにすると「し」の字の形となり、ふっくらとした旨味の濃いものができる。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0036/index.html",
+      "fetched_at": "2026-11-16T14:01:14.162Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 37,
+      "name_ja": "万願寺甘とう",
+      "registration_date": "平成29年6月23日",
+      "production_area_text": "京都府綾部市、舞鶴市及び福知山市",
+      "prefecture_codes": [
+        "26"
+      ],
+      "producer_group": "東京都千代田区大手町1-3-1全国農業協同組合連合会公式ページ",
+      "characteristics_ja": "辛み成分のない甘味種とうがらし。ピーマンのような肉厚な果肉を有する。大型果であるが果肉は柔らかく、丸ごと食べられる。肩部のくびれとやや湾曲した果形が特徴。さわやかな甘い香りと、ほのかなとうがらしの香りが匂う独特の風味。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0037/index.html",
+      "fetched_at": "2026-11-16T14:01:15.845Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 38,
+      "name_ja": "飯沼栗",
+      "registration_date": "平成29年6月23日",
+      "production_area_text": "茨城県東茨城郡茨城町",
+      "prefecture_codes": [
+        "08"
+      ],
+      "producer_group": "茨城県東茨城郡茨城町下飯沼648-1下飯沼栗生産販売組合公式ページ",
+      "characteristics_ja": "飯沼栗は独自の栽培技術で1つの毬に1果の大粒の栗を作り上げた。その大きさに加え、果実洗浄や徹底した選果を行い、色つや・形状等に優れたものを選別。冷温貯蔵により甘さが増した時期に計画出荷。東京都中央卸売市場における過去5年間の販売価格は、同市場における平均価格の約2倍。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0038/index.html",
+      "fetched_at": "2026-11-16T14:01:17.845Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 39,
+      "name_ja": "紀州金山寺味噌",
+      "registration_date": "平成29年8月10日",
+      "production_area_text": "和歌山県",
+      "prefecture_codes": [
+        "30"
+      ],
+      "producer_group": "和歌山県和歌山市美園町5丁目6番12号紀州味噌工業協同組合公式ページ",
+      "characteristics_ja": "和歌山県内で伝統製法により生産されている食べる味噌。野菜を麹と一緒に仕込み、発酵・熟成させているため、麹と野菜の味とが溶け合い、味がまろやかである。また、粒が残った状態でも柔らかな食感である。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0039/index.html",
+      "fetched_at": "2026-11-16T14:01:19.836Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 40,
+      "name_ja": "美東ごぼう",
+      "registration_date": "平成29年9月15日",
+      "production_area_text": "山口県美祢市美東町",
+      "prefecture_codes": [
+        "35"
+      ],
+      "producer_group": "山口県山口市小郡下郷2139番地山口県農業協同組合公式ページ",
+      "characteristics_ja": "長根のごぼうで先端まで肉付きが良く、食感が柔らかい。丁寧な出荷作業で香りが損なわれない。品質の良さから、市場関係者からも高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0040/index.html",
+      "fetched_at": "2026-11-16T14:01:21.835Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 41,
+      "name_ja": "プロシュット ディ パルマ",
+      "registration_date": "平成29年9月15日",
+      "production_area_text": "イタリア共和国エミリア＝ロマーニャ州パルマ県内の一部地域（(ア)エミリア街道から5km以上南に離れ、(イ)海抜900m以下であり、かつ(ウ)エンザ川（東端）及びスティロネ川（西端）に挟まれた地域）。",
+      "prefecture_codes": [],
+      "producer_group": "コンソルツィオ デル プロッシュット ディ パルマPARMA (PR) LARGO CALAMANDREI 1/A CAP 43121 ITALY公式ページ",
+      "characteristics_ja": "厳選された豚肉を最小限の塩で1年以上熟成された柔らかく風味豊かな生ハム。EUにおけるGI登録品（一定の地域内で生産・加工・製造の全てが行われるものを対象とするPDO[原産地呼称保護]産品として登録されている）。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0041/index.html",
+      "fetched_at": "2026-11-16T14:01:23.826Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 42,
+      "name_ja": "木頭ゆず",
+      "registration_date": "平成29年9月15日",
+      "production_area_text": "徳島県那賀郡那賀町",
+      "prefecture_codes": [
+        "36"
+      ],
+      "producer_group": "徳島県那賀郡那賀町延野字王子16-1木頭ゆず振興協議会",
+      "characteristics_ja": "果皮障害の発生が少なく、外観が美しい。半世紀に渡る優良系統選抜により、果皮が厚く、果汁が多くて香りが良い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0042/index.html",
+      "fetched_at": "2026-11-16T14:01:25.845Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 43,
+      "name_ja": "上庄さといも",
+      "registration_date": "平成29年11月10日",
+      "production_area_text": "福井県大野市上庄地区（昭和29年6月30日現在における行政区画名としての福井県大野郡上庄村）",
+      "prefecture_codes": [
+        "18"
+      ],
+      "producer_group": "福井県福井市大手3丁目2番18号福井県農業協同組合公式ページ",
+      "characteristics_ja": "在来系統の「大野在来」と呼ばれるサトイモで、肉質が非常に緻密で固くしまっており、煮くずれしにくく、食べるともちもちとした独特の歯触りを持つ。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0043/index.html",
+      "fetched_at": "2026-11-16T14:01:27.875Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 44,
+      "name_ja": "琉球もろみ酢",
+      "registration_date": "平成29年11月10日",
+      "production_area_text": "沖縄県",
+      "prefecture_codes": [
+        "47"
+      ],
+      "producer_group": "沖縄県那覇市辻二丁目4番17号琉球もろみ酢事業協同組合",
+      "characteristics_ja": "琉球泡盛のもろみ粕を原料とする非発泡性飲料。琥珀色で酸味があるが、主な酸味成分がクエン酸であるため、鼻にツンとくる刺激や酢酸臭がなく飲みやすい。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0044/index.html",
+      "fetched_at": "2026-11-16T14:01:29.891Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 45,
+      "name_ja": "若狭小浜小鯛ささ漬",
+      "registration_date": "平成29年11月10日",
+      "production_area_text": "福井県小浜市",
+      "prefecture_codes": [
+        "18"
+      ],
+      "producer_group": "福井県小浜市川崎1丁目3-6協同組合小浜ささ漬協会",
+      "characteristics_ja": "日本海産の小鯛を三枚におろして薄塩にし、酢あるいは調味酢に漬けた後、樽詰め等にしたもの。皮の色が美しいピンク色に輝き、身はつやを伴った淡い飴色または透明感のある白色で身の締まりと適度な塩気と酸味を有している。塩や酢の使い方により保存性を有しながら生に近い風味を持つ。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0045/index.html",
+      "fetched_at": "2026-11-16T14:01:31.899Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 46,
+      "name_ja": "桜島小みかん",
+      "registration_date": "平成29年11月10日",
+      "production_area_text": "鹿児島市桜島横山町、桜島白浜町、桜島二俣町、桜島松浦町、桜島西道町、桜島藤野町、桜島武町、桜島赤生原町、桜島小池町、桜島赤水町、新島町(平成16年10月31日時点における行政区画名としての鹿児島県鹿児島郡桜島町)",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県鹿児島市小川町27-17鹿児島みらい農業協同組合公式ページ",
+      "characteristics_ja": "果実は極めて小さいが、果肉は柔らかく多汁で、甘さと酸味のバランスがとれ食味が良いみかん。果皮には、柑橘系特有の爽やかな香気がある。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0046/index.html",
+      "fetched_at": "2026-11-16T14:01:33.920Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 47,
+      "name_ja": "岩手野田村荒海ホタテ",
+      "registration_date": "平成29年11月10日",
+      "production_area_text": "岩手県野田村野田湾",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県九戸郡野田村大字野田第27地割73番地野田村漁業協同組合公式ページ",
+      "characteristics_ja": "プランクトンが豊富で自由に泳ぎ回れる環境下で養殖されたホタテガイ。身は肉厚で旨味が濃く、貝柱は繊維がしっかりとして弾力がある。貝殻は表面に付着した生物が丁寧に除去されているため美しい。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0047/index.html",
+      "fetched_at": "2026-11-16T14:01:35.908Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 48,
+      "name_ja": "奥飛騨山之村寒干し大根",
+      "registration_date": "平成29年11月10日",
+      "production_area_text": "岐阜県飛騨市神岡町山之村地区(岐阜県飛騨市神岡町伊西・森茂・岩井谷・下之本・瀬戸・和佐府・打保地区の総称)",
+      "prefecture_codes": [
+        "21"
+      ],
+      "producer_group": "岐阜県飛騨市神岡町下之本451番地2すずしろグループ",
+      "characteristics_ja": "山之村地区で、冬場の保存食として伝統的に作られてきた輪切りで厚みのある寒干し大根。アメ色で煮物などにすると独特の甘みとコリッとした歯応えのある食感。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0048/index.html",
+      "fetched_at": "2026-11-16T14:01:37.943Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 49,
+      "name_ja": "八丁味噌",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "愛知県",
+      "prefecture_codes": [
+        "23"
+      ],
+      "producer_group": "愛知県名古屋市中区栄1丁目16番7号愛知県味噌溜醤油工業協同組合公式ページ愛知県岡崎市八丁町69番地八丁味噌協同組合公式ページ",
+      "characteristics_ja": "赤褐色で色が濃く、適度な酸味、うまみと苦渋味といった他の味噌にない独特な風味を有する。愛知県民の濃い味を好む嗜好と相まって「名古屋めし」の代表的な調味料として定着。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0049/index.html",
+      "fetched_at": "2026-11-16T14:01:39.937Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 50,
+      "name_ja": "堂上蜂屋柿",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "岐阜県美濃加茂市",
+      "prefecture_codes": [
+        "21"
+      ],
+      "producer_group": "岐阜県美濃加茂市前平町3-16美濃加茂市堂上蜂屋柿振興会公式ページ",
+      "characteristics_ja": "非常に大きい干し柿で、平均80gとなる。果肉は飴色で繊維質が少なく柔らかい。糖度は65度にもなる。品質が良く贈答品として高く評価。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0050/index.html",
+      "fetched_at": "2026-11-16T14:01:41.948Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 51,
+      "name_ja": "ひばり野オクラ",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "秋田県雄勝郡羽後町",
+      "prefecture_codes": [
+        "05"
+      ],
+      "producer_group": "秋田県雄勝郡羽後町西馬音内字中野19-35JAこまち新成園芸組合",
+      "characteristics_ja": "身が大きいにもかかわらず、柔らかいオクラ。多彩な調理方法の料理に使用できる点や、安定した品質が評価されて、他産地オクラの3割～5割程度高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0051/index.html",
+      "fetched_at": "2026-11-16T14:01:43.957Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 52,
+      "name_ja": "小川原湖産大和しじみ",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "青森県上北郡東北町（小川原湖を含む。）、上北郡六ヶ所村、三沢市",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県上北郡東北町旭北四丁目31番地662小川原湖漁業協同組合公式ページ",
+      "characteristics_ja": "大粒で濃厚な出汁が出るだけでなく、身もしっかり味わえることが特徴のヤマトシジミ。外見も良く、出荷後にも鮮度の良い状態が保持できる。また、しじみ専用の市場で品質がチェックされるため、品質にばらつきがなく安定した品質を維持。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0052/index.html",
+      "fetched_at": "2026-11-16T14:01:45.962Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 53,
+      "name_ja": "入善ジャンボ西瓜",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "富山県下新川郡入善町",
+      "prefecture_codes": [
+        "16"
+      ],
+      "producer_group": "富山県下新川郡入善町入膳3489-1みな穂農業協同組合公式ページ",
+      "characteristics_ja": "ラグビーボールのような長楕円形のユニークな外見であり、果皮の色は濃く縞がはっきりとしている。平均重量が17～19kgと大きい。サッパリとした甘みが口の中で広がる。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0053/index.html",
+      "fetched_at": "2026-11-16T14:01:47.960Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 54,
+      "name_ja": "香川小原紅早生みかん",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "香川県",
+      "prefecture_codes": [
+        "37"
+      ],
+      "producer_group": "香川県高松市寿町1丁目3番6号香川県農業協同組合公式ページ",
+      "characteristics_ja": "果皮の色が鮮やかな濃紅色であることが特徴の温州みかん。国内で栽培されている約100品種の温州みかんの内で最も紅いといわれている。糖度と酸度のバランスがとれ食味が良い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0054/index.html",
+      "fetched_at": "2026-11-16T14:01:49.969Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 55,
+      "name_ja": "宮崎牛",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "宮崎県内",
+      "prefecture_codes": [
+        "45"
+      ],
+      "producer_group": "宮崎県宮崎市霧島1丁目1番地1より良き宮崎牛づくり対策協議会公式ページ",
+      "characteristics_ja": "きめ細やかなサシを持ち、口に含むと広がるほのかな甘みと芳醇な香りが特徴。地域を挙げた高品質な肉牛作りが高く評価され、第9回（H19）及び第10回（H24）全国和牛能力共進会において総合優勝。第11回大会（H29）でも肉牛の部で内閣総理大臣賞を受賞。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0055/index.html",
+      "fetched_at": "2026-11-16T14:01:51.654Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 56,
+      "name_ja": "近江牛",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "滋賀県内",
+      "prefecture_codes": [
+        "25"
+      ],
+      "producer_group": "滋賀県近江八幡市鷹飼町北四丁目12-2一般社団法人滋賀県畜産振興協会公式ページ",
+      "characteristics_ja": "融点が低い不飽和脂肪酸であるオレイン酸を多く含んでおり脂質の口溶けが良い。約400年前から生産が続く最も古い銘柄牛のひとつであり、日本の牛肉食文化への貢献や肥育技術の高さから日本三大和牛とも称される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0056/index.html",
+      "fetched_at": "2026-11-16T14:01:53.658Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 57,
+      "name_ja": "辺塚だいだい",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "鹿児島県肝属郡肝付町、南大隅町",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県鹿屋市白崎町1番1号鹿児島きもつき農業協同組合公式ページ",
+      "characteristics_ja": "ダイダイとは異なる系統の地域固有の香酸柑橘類。果実は、ダイダイに比べて小ぶり。果皮は、薄く滑らかでライムにも似た独特の香りがある。果汁歩合は50％前後と豊富で、やわらかな酸味とおだやかでふんわりとただよう香りがある。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0057/index.html",
+      "fetched_at": "2026-11-16T14:01:55.673Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 58,
+      "name_ja": "鹿児島黒牛",
+      "registration_date": "平成29年12月15日",
+      "production_area_text": "鹿児島県内",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県鹿児島市鴨池新町10番1号鹿児島県肉用牛振興協議会公式ページ",
+      "characteristics_ja": "肉質はきめ細かく柔らかい。霜降りのバランスが良く、融点が低い不飽和脂肪酸を含むため、とろけるような食感。統一的な指導方針のもと、飼養管理技術や種雄牛の改良を継続して推進してきた結果、第11回全国和牛能力共進会（H29）において、最優秀枝肉賞を受賞し、総合優勝。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0058/index.html",
+      "fetched_at": "2026-11-16T14:01:57.686Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 59,
+      "name_ja": "水戸の柔甘ねぎ",
+      "registration_date": "平成30年2月7日",
+      "production_area_text": "茨城県水戸市、東茨城郡城里町及び同郡茨城町",
+      "prefecture_codes": [
+        "08"
+      ],
+      "producer_group": "茨城県水戸市赤塚2丁目27番地水戸農業協同組合公式ページ",
+      "characteristics_ja": "軟白部分が一般的な根深ねぎより1.3倍～1.6倍長く（約40cm）、曲がりが少ない。柔らかく、グルコースの含有量が高いため甘みがある。ピルビン酸が少ないことから辛味やえぐみが少なく、緑の部分まで生でも食することができる。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0059/index.html",
+      "fetched_at": "2026-11-16T14:01:59.376Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 60,
+      "name_ja": "松館しぼり大根",
+      "registration_date": "平成30年4月9日",
+      "production_area_text": "秋田県鹿角市八幡平字松館地区",
+      "prefecture_codes": [
+        "05"
+      ],
+      "producer_group": "秋田県鹿角市八幡平字松館28番地松館しぼり大根栽培組合",
+      "characteristics_ja": "松館地区で伝統的に栽培されてきた在来の辛み大根。やや丸みを帯びたくさび形で、辛み大根としては大型。肉質が硬く貯蔵性が良い。絞り汁を薬味、付けダレ等として多様な料理に利用する。強い辛みを持つが、ショ糖含量が高いため、辛さだけでなく甘みも感じられる。市場では独特な風味を有する薬味用の大根として一般的な大根に比べ高値で取引。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0060/index.html",
+      "fetched_at": "2026-11-16T14:02:01.400Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 61,
+      "name_ja": "対州そば",
+      "registration_date": "平成30年4月9日",
+      "production_area_text": "長崎県対馬市",
+      "prefecture_codes": [
+        "42"
+      ],
+      "producer_group": "長崎県対馬市厳原町中村606-19 JA対馬営農部内対州そば振興協議会",
+      "characteristics_ja": "対州（対馬国の別称）在来のそば。他産地のそばと比べ、食味・風味に優れ、苦みを有するというそばの原種に近い特性を有し、また、小粒であるが、粒揃いが良く充実している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0061/index.html",
+      "fetched_at": "2026-11-16T14:02:03.417Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 62,
+      "name_ja": "山形セルリー",
+      "registration_date": "平成30年4月9日",
+      "production_area_text": "山形県山形市内",
+      "prefecture_codes": [
+        "06"
+      ],
+      "producer_group": "山形県山形市幸町18番20号山形市農業協同組合公式ページ",
+      "characteristics_ja": "葉柄が太すぎず、成長しても繊維が柔らかく瑞々しくシャキシャキとした食感でえぐみ・苦みが少ない。長年にわたる個体選抜を行い特性を維持。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0062/index.html",
+      "fetched_at": "2026-11-16T14:02:05.429Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 63,
+      "name_ja": "南郷トマト",
+      "registration_date": "平成30年8月6日",
+      "production_area_text": "福島県南会津郡南会津町、只見町、下郷町",
+      "prefecture_codes": [
+        "07"
+      ],
+      "producer_group": "福島県南会津郡南会津町宮床字川久保22-1番地南郷トマト生産組合公式ページ",
+      "characteristics_ja": "食味等の品質が良好で安定している夏秋トマト。京浜地区の青果市場で夏秋トマトの取扱量の上位を占める福島県産の中でも平均価格が1割程度高い。高品質トマトの生産等が高い評価。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0063/index.html",
+      "fetched_at": "2026-11-16T14:02:07.433Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 64,
+      "name_ja": "ヤマダイかんしょ",
+      "registration_date": "平成30年8月6日",
+      "production_area_text": "宮崎県串間市",
+      "prefecture_codes": [
+        "45"
+      ],
+      "producer_group": "宮崎県串間市大字奈留5237-1宮崎県農業協同組合 串間市大束地区本部公式ページ",
+      "characteristics_ja": "加熱すると快いもろさのあるホクホクとした食感と上品な甘さ。鮮やかな紅色。丁寧なひげ根の処理による美しい外観。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0064/index.html",
+      "fetched_at": "2026-11-16T14:02:09.451Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 65,
+      "name_ja": "岩出山凍り豆腐",
+      "registration_date": "平成30年8月6日",
+      "production_area_text": "宮城県大崎市岩出山（平成18年3月30日現在における行政区画名としての宮城県玉造郡岩出山町）",
+      "prefecture_codes": [
+        "04"
+      ],
+      "producer_group": "宮城県栗原市築館字照越大ケ原43番地1新みやぎ農業協同組合公式ページ",
+      "characteristics_ja": "色が白く肌理が整っており、弾力に富んだ硬めの歯触りと滑らかな舌触りを有している。独自の製法により雑味が少なく、大豆の風味が豊かで、煮崩れせずに形が整ったまま出汁がよく染み込む。郷土料理に欠かせない伝統的な具材として重宝されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0065/index.html",
+      "fetched_at": "2026-11-16T14:02:11.452Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 66,
+      "name_ja": "岩手木炭",
+      "registration_date": "平成30年8月6日",
+      "production_area_text": "岩手県",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県盛岡市南仙北二丁目3番21号一般社団法人岩手県木炭協会公式ページ",
+      "characteristics_ja": "炭質が硬く火持ちが良い。炭素割合は概ね90％（全国規格75％以上）と高く、燃焼時の煙や炎、臭いが最小限に抑えられ、燃焼後に残る灰も少ない。その品質は高く評価され、平成18年度から参加している農林水産祭において、農林水産大臣賞や林野庁長官賞を現在に至るまで毎年受賞。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0066/index.html",
+      "fetched_at": "2026-11-16T14:02:13.463Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 67,
+      "name_ja": "くまもとあか牛",
+      "registration_date": "平成30年9月27日",
+      "production_area_text": "熊本県",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県熊本市東区桜木六丁目3-54熊本県産牛肉消費拡大推進協議会公式ページ",
+      "characteristics_ja": "肉質は赤身が多く適度な脂肪交雑。赤身の特徴的なあっさりした味わいとやわらかさ、ヘルシーさを兼ね備えている。黒毛和種に比べてうま味を感じさせる遊離アミノ酸が多く、甘味を呈するグリコーゲンも豊富。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0067/index.html",
+      "fetched_at": "2026-11-16T14:02:15.524Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 68,
+      "name_ja": "二子さといも",
+      "registration_date": "平成30年9月27日",
+      "production_area_text": "岩手県北上市",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県北上市芳町1番1号二子さといも協議会",
+      "characteristics_ja": "味が濃く、食感は滑らか。柔らかいが強い粘り気があり、煮崩れしない。粒ぞろいが良く大玉。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0068/index.html",
+      "fetched_at": "2026-11-16T14:02:17.531Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 69,
+      "name_ja": "越前がに",
+      "registration_date": "平成30年9月27日",
+      "production_area_text": "福井県",
+      "prefecture_codes": [
+        "18"
+      ],
+      "producer_group": "福井県福井市大手2丁目8番10号福井県漁業協同組合連合会公式ページ",
+      "characteristics_ja": "漁獲獲後水揚げまでの間、冷温で保管されるため、鮮度が良く、身質が良く、鮮度低下の早いカニミソや内子（卵巣）も濃厚な旨味を持ち、品質が高いずわいがに。福井県により90年以上にわたり皇室に特産品として献上され、同県を代表する水産物として全国的に高い知名度を有し、重量当たりの単価は全国平均を上回っている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0069/index.html",
+      "fetched_at": "2026-11-16T14:02:19.568Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 70,
+      "name_ja": "大山ブロッコリー",
+      "registration_date": "平成30年12月27日",
+      "production_area_text": "鳥取県西伯郡（大山町、日吉津村、南部町、伯耆町）、日野郡（日南町、日野町、江府町）、米子市",
+      "prefecture_codes": [
+        "31"
+      ],
+      "producer_group": "鳥取県米子市東福原1-5-16鳥取西部農業協同組合公式ページ",
+      "characteristics_ja": "徹底した品質管理、食味の良さ、市場への安定供給によって、市場において高く評価されている。全国有数のブロッコリー産地。最も売上げのある名古屋市場における占有率は約2割、平均価格は約1割高。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0070/index.html",
+      "fetched_at": "2026-11-16T14:02:21.542Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 71,
+      "name_ja": "奥久慈しゃも",
+      "registration_date": "平成30年12月27日",
+      "production_area_text": "茨城県久慈郡大子町、常陸大宮市、常陸太田市、高萩市",
+      "prefecture_codes": [
+        "08"
+      ],
+      "producer_group": "茨城県久慈郡大子町袋田3721農事組合法人奥久慈しゃも生産組合",
+      "characteristics_ja": "茨城県内で系統選抜された闘争性の低い軍鶏種、名古屋種及びロードアイランドレッド種を交配して作出された地域特有の交配様式・血統を持つ地鶏。肉は身が良くしまり、肉汁が豊富。脂肪が非常に少なく歯ごたえがあり、鶏特有の臭みがほとんど感じられない。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0071/index.html",
+      "fetched_at": "2026-11-16T14:02:23.551Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 72,
+      "name_ja": "こおげ花御所柿",
+      "registration_date": "平成30年12月27日",
+      "production_area_text": "鳥取県八頭郡八頭町",
+      "prefecture_codes": [
+        "31"
+      ],
+      "producer_group": "鳥取県鳥取市湖山町東5丁目261番地鳥取いなば農業協同組合公式ページ",
+      "characteristics_ja": "旧郡家（こおげ）町の在来品種で200年以上前から栽培されている「花御所柿」を用いる。一般的な柿と比べて甘く、果肉が緻密でジューシー。昭和22年には戦後初の全国果実展示品評会において、花御所柿が柿の部1等賞となるなど、高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0072/index.html",
+      "fetched_at": "2026-11-16T14:02:25.574Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 73,
+      "name_ja": "浄法寺漆",
+      "registration_date": "平成30年12月27日",
+      "production_area_text": "岩手県全域、青森県三戸郡、八戸市、十和田市、秋田県鹿角郡小坂町、鹿角市、大館市",
+      "prefecture_codes": [
+        "03",
+        "02",
+        "05"
+      ],
+      "producer_group": "岩手県二戸市浄法寺町下前田37-4岩手県浄法寺漆生産組合",
+      "characteristics_ja": "硬化後の強度が非常に優れているうえに、安定した品質を有する漆。透明度、硬化時間、粘度等のバリエーションも豊富であることから、漆芸家や塗師、文化財修復職人などの需要者から高く評価。国宝や重要文化財など日本を代表する建造物の修理・修復に使用。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0073/index.html",
+      "fetched_at": "2026-11-16T14:02:27.581Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 74,
+      "name_ja": "菊池水田ごぼう",
+      "registration_date": "平成31年3月20日",
+      "production_area_text": "熊本県菊池市、熊本県合志市、熊本県菊池郡大津町、熊本県菊池郡菊陽町",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県菊池市旭志川辺1875番地菊池地域農業協同組合公式ページ",
+      "characteristics_ja": "肌が白く曲がりが少ない。柔らかくあくが少ない。出荷期間が長く、期間をとおして品質、数量とも安定している点が市場関係者から高く評価。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0074/index.html",
+      "fetched_at": "2026-11-16T14:02:29.591Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 75,
+      "name_ja": "つるたスチューベン",
+      "registration_date": "平成31年3月20日",
+      "production_area_text": "青森県北津軽郡鶴田町、板柳町（小幡、野中、掛落林、柏木、牡丹森）、五所川原市七ツ館、つがる市柏桑野木田",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県北津軽郡鶴田町大字鶴田字早瀬200番地1つるたスチューベン日本一推進協議会公式ページ",
+      "characteristics_ja": "糖度が18度以上と非常に甘い。房が大きく着粒数が多いが、一粒一粒が充実し房全体が良く締まっていることから貯蔵性が良い。収穫した10月から翌年の2月頃まで食味と鮮度を維持したまま出荷が可能で、市場では、年明け以降でも取引が行える数少ない国産ぶどうとして高値で取引される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0075/index.html",
+      "fetched_at": "2026-11-16T14:02:31.582Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 76,
+      "name_ja": "小笹うるい",
+      "registration_date": "平成31年3月20日",
+      "production_area_text": "上山市東地区、本庄地区の一部",
+      "prefecture_codes": [
+        "06"
+      ],
+      "producer_group": "山形県山形市旅篭町一丁目12番35号山形農業協同組合公式ページ",
+      "characteristics_ja": "うるい特有のぬめりが強く、シャキシャキとした食感。食用として好まれる茎の白い部分が一般的なうるいに比べて2割程度長い。光沢がある鮮やかな外観と食味の良さから市場での評価も高く、一般的なうるいに比べて高値で取り引きされている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0076/index.html",
+      "fetched_at": "2026-11-16T14:02:33.578Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 77,
+      "name_ja": "東京しゃも",
+      "registration_date": "令和元年5月8日",
+      "production_area_text": "東京都",
+      "prefecture_codes": [
+        "13"
+      ],
+      "producer_group": "東京都あきる野市菅生347東京しゃも生産組合公式ページ",
+      "characteristics_ja": "品種改良された純系軍鶏とロードアイランドレッドを交配し、更に純系軍鶏と戻し交配する（三元交配様式）ことで、軍鶏系統を75%引継ぎ、純系軍鶏に近い肉質を確保している。筋肉の発育が進み、身が引き締まり歯ごたえがある。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0077/index.html",
+      "fetched_at": "2026-11-16T14:02:35.582Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 78,
+      "name_ja": "佐用もち大豆",
+      "registration_date": "令和元年5月8日",
+      "production_area_text": "兵庫県佐用郡佐用町",
+      "prefecture_codes": [
+        "28"
+      ],
+      "producer_group": "兵庫県佐用郡佐用町佐用2611番地1佐用もち大豆振興部会",
+      "characteristics_ja": "グリシニン（タンパク質）含有量が多く、加熱するともちもちした食感を有する在来種の大豆。一般的な品種と比較すると大粒で約3割重く、ショ糖をはじめとした糖質含量が高く甘味が強い。大豆を専門に取り扱う流通業者からこれらの品質が高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0078/index.html",
+      "fetched_at": "2026-11-16T14:02:37.604Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 79,
+      "name_ja": "いぶりがっこ",
+      "registration_date": "令和元年5月8日",
+      "production_area_text": "秋田県",
+      "prefecture_codes": [
+        "05"
+      ],
+      "producer_group": "秋田県秋田市旭北錦町1番47号 5階 秋田県中小企業団体中央会内秋田県いぶりがっこ振興協議会公式ページ",
+      "characteristics_ja": "パリパリとした食感、香ばしい燻しの香りと大根の甘みが一体となった独特の風味。野菜を燻して漬け物にした、日本のみならず世界でも希少な燻製食品。秋田県の特産食材として、県外での人気が高まり、全国的に野菜漬物の生産が減少する中、年々生産量を増加するなど、社会的評価が確立。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0079/index.html",
+      "fetched_at": "2026-11-16T14:02:39.615Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 80,
+      "name_ja": "⼤栄⻄⽠",
+      "registration_date": "令和元年6月14日",
+      "production_area_text": "⿃取県東伯郡北栄町・琴浦町、倉吉市",
+      "prefecture_codes": [
+        "31",
+        "12"
+      ],
+      "producer_group": "⿃取県倉吉市越殿町1409番地⿃取中央農業協同組合公式ページ",
+      "characteristics_ja": "交配後、約48日頃まで完熟させたスイカ。形状、品質にバラツキが少なく、果実中心部と皮ぎわの糖度差が少ない、安定した品質・供給が確保できるスイカとして、市場から高い評価を得ている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0080/index.html",
+      "fetched_at": "2026-11-16T14:02:41.617Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 81,
+      "name_ja": "津南の雪下にんじん",
+      "registration_date": "令和元年6月14日",
+      "production_area_text": "新潟県中魚沼郡津南町",
+      "prefecture_codes": [
+        "15"
+      ],
+      "producer_group": "新潟県中魚沼郡津南町大字下船渡戊585番地 津南町役場農林振興課津南雪下にんじん協議会",
+      "characteristics_ja": "日本有数の豪雪地帯である津南町において、初冬から春にかけて3ヶ月間以上深い積雪下で栽培される。甘みや旨みの成分であるアスパラギンなどのアミノ酸や香り成分であるカリオフィレンを豊富に含んでおり、マイルドな甘さと旨みを有し香りも良い。独特の甘みや旨みといった特性が評価され、出荷先の市場や量販店において、高価格で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0081/index.html",
+      "fetched_at": "2026-11-16T14:02:43.600Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 82,
+      "name_ja": "善通寺産四角スイカ",
+      "registration_date": "令和元年6月14日",
+      "production_area_text": "香川県善通寺市",
+      "prefecture_codes": [
+        "37"
+      ],
+      "producer_group": "香川県高松市寿町1丁目3番6号香川県農業協同組合公式ページ",
+      "characteristics_ja": "サイコロ状の四角い形をしたスイカの果実で、スイカの外皮は縞がほぼ垂直で整った縞模様であることから、美しい外観を有している。ユニークな四角い形や美しい外観が市場において評価され、高価格で取引されている。善通寺市のふるさと納税の返礼品にも採用されるなど、善通寺市を代表する特産品となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0082/index.html",
+      "fetched_at": "2026-11-16T14:02:45.604Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 83,
+      "name_ja": "比婆牛",
+      "registration_date": "令和元年9月9日",
+      "production_area_text": "広島県",
+      "prefecture_codes": [
+        "34"
+      ],
+      "producer_group": "広島県庄原市中本町一丁目10番1号比婆牛振興会公式ページ",
+      "characteristics_ja": "日本最古の蔓牛（多くの牛の中から優良牛を選び出して造成した系統牛）のひとつである「岩倉蔓」の血統を有する黒毛和牛の牛肉。不飽和脂肪酸割合について遺伝的に高い能力を持っているため、「比婆牛」の肉質は口どけがよく、やわらかい舌触りが特徴。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0083/index.html",
+      "fetched_at": "2026-11-16T14:02:47.607Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 84,
+      "name_ja": "豊島タチウオ",
+      "registration_date": "令和元年9月9日",
+      "production_area_text": "広島県呉市豊浜町豊島沖周辺海域",
+      "prefecture_codes": [
+        "34"
+      ],
+      "producer_group": "広島県呉市豊浜町豊島4136-22呉豊島漁業協同組合",
+      "characteristics_ja": "豊島の漁師に受け継がれてきた一本釣り漁法、鮮度保持技術により、傷のない美しい外観、高い鮮度を有しているタチウオ。その見た目の美しさ、鮮度の良さが市場から高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0084/index.html",
+      "fetched_at": "2026-11-16T14:02:49.620Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 85,
+      "name_ja": "伊吹そば",
+      "registration_date": "令和元年9月9日",
+      "production_area_text": "滋賀県米原市",
+      "prefecture_codes": [
+        "25"
+      ],
+      "producer_group": "滋賀県米原市伊吹1760番地伊吹そば生産組合",
+      "characteristics_ja": "伊吹山中腹で栽培されてきた在来種で主に直径4.5mm以下の小粒なそば。甘皮（種皮）の部分が多く、それに由来する緑の色調や香りが強く出る。また、うま味と甘みは他の優良品種と比べても遜色がなく、製粉業者やそば店から高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0085/index.html",
+      "fetched_at": "2026-11-16T14:02:51.646Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 86,
+      "name_ja": "今金男しゃく",
+      "registration_date": "令和元年9月9日",
+      "production_area_text": "北海道瀬棚郡今金町及び久遠郡せたな町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道瀬棚郡今金町字今金141番地今金町農業協同組合公式ページ",
+      "characteristics_ja": "白色で美しい外観を有しライマン価13.5％以上の安定した品質とホクホクとした自然にとける舌触りが特徴の男爵品種の馬鈴薯。厳しい選果基準を設け、形状や外観が良いことから、市場では品質、食味ともにトップクラスと評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0086/index.html",
+      "fetched_at": "2026-11-16T14:02:53.667Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 87,
+      "name_ja": "東出雲のまる畑ほし柿",
+      "registration_date": "令和元年12月10日",
+      "production_area_text": "島根県松江市東出雲町上意東畑地区",
+      "prefecture_codes": [
+        "32"
+      ],
+      "producer_group": "島根県松江市殿町19番地1島根県農業協同組合公式ページ",
+      "characteristics_ja": "専⽤の2～4階建ての柿⼩屋で⼲し上げた高糖度（80度前後）の⼲柿。果⾁は深みのある橙⾊で⼲柿の表⾯には⽩く糖が吹いており、果実の中⼼部まで⼗分に乾燥しているが⼈の⽿たぶ程度の適度な柔らかさをもつ。高糖度でありながら、その⽢さは「上品な⽢さ」に感じられる。400年以上の⼲柿の⽣産の歴史と伝統、品質の良さが評価され、特にお歳暮の⾼級贈答品として⾼い需要がある。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0087/index.html",
+      "fetched_at": "2026-11-16T14:02:55.680Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 88,
+      "name_ja": "田浦銀太刀",
+      "registration_date": "令和元年12月10日",
+      "production_area_text": "熊本県葦北郡芦北町田浦沖及びその周辺海域（八代海）",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県葦北郡芦北町大字田浦町426-3芦北町漁業協同組合公式ページ",
+      "characteristics_ja": "芦北町田浦漁港に水揚げされる釣りたちうお。肉付きが良く、脂がほどよく乗る割に白身魚の旨みも良好に備わり、身の締まった身質で魚体は光沢のある鮮やかな銀白色の美しい外観が保たれている。品質の良さは市場関係者に高く評価され、熊本市内の地方卸売市場で他のたちうおと比べ約5割高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0088/index.html",
+      "fetched_at": "2026-11-16T14:02:57.396Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 89,
+      "name_ja": "大野あさり",
+      "registration_date": "令和元年12月10日",
+      "production_area_text": "広島県廿日市市",
+      "prefecture_codes": [
+        "34"
+      ],
+      "producer_group": "広島県廿日市市沖塩屋三丁目4番21号大野町漁業協同組合広島県廿日市市大野二丁目8番5号大野漁業協同組合広島県廿日市市下の浜4番17号浜毛保漁業協同組合",
+      "characteristics_ja": "ほとんどが殻長35mm以上で45mmを超えるサイズも珍しくない大型のあさり。身質は肉厚でふっくらとし、あさりのうま味が強く、出汁も濃厚な味わいとなる。また、砂かみが少なく品質が安定している。どのような料理でも見栄えが良く、味が引き立つと需要者に高く評価され、高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0089/index.html",
+      "fetched_at": "2026-11-16T14:02:59.408Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 90,
+      "name_ja": "大鰐温泉もやし",
+      "registration_date": "令和2年3月30日",
+      "production_area_text": "青森県南津軽郡大鰐町",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県南津軽郡大鰐町大字大鰐字川辺11-11大鰐温泉もやし増産推進委員会",
+      "characteristics_ja": "湯量の豊富な大鰐温泉の温泉熱と温泉水を活用して約1週間かけて土耕栽培される、江戸時代から引き継がれてきた津軽伝統野菜。長さが30cm以上で、太さは一般的な豆もやしのおおよそ半分以下。その特有の形状により食感がシャキシャキしており、甘み・うま味を呈するアラニンが一般的な大豆もやしに比べて多く含まれている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0090/index.html",
+      "fetched_at": "2026-11-16T14:03:01.419Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 91,
+      "name_ja": "三瓶そば",
+      "registration_date": "令和2年3月30日",
+      "production_area_text": "島根県⼤⽥市三瓶町及び⼭⼝町",
+      "prefecture_codes": [
+        "32"
+      ],
+      "producer_group": "島根県大田市三瓶町池田219-5三瓶そば振興協議会",
+      "characteristics_ja": "三瓶⼭麓の⼤⽥市三瓶町及び⼭⼝町で古くから栽培されている在来種のそば。本州で栽培される主要なそばの品種と⽐べると、⼩粒で引き締まっており、苦味の強さに起因した、深味のある濃い味が特徴である。三瓶の在来種としての希少性と、粘りのよさ、味といった品質が、全国各地のそば粉を扱う製粉会社や他府県のこだわりの蕎⻨屋から⾼く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0091/index.html",
+      "fetched_at": "2026-11-16T14:03:03.414Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 92,
+      "name_ja": "檜山海参",
+      "registration_date": "令和2年3月30日",
+      "production_area_text": "北海道久遠郡せたな町、二海郡八雲町、爾志郡乙部町、檜山郡江差町及び上ノ国町、奥尻郡奥尻町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道爾志郡乙部町字元町520番地ひやま漁業協同組合",
+      "characteristics_ja": "生産地の地先海面で漁獲されたなまこを同地域で加工した干しなまこ。疣足（いぼあし）の突起に覆われたような形態で姿が良い。水戻し後は、姿を良好に保ちながら、肉厚で身崩れせず、適度な粘りと弾力を有し食感が良い。塩抜きの手間が省け調理しやすい。中国料理で価値の高い「刺参」に相当し、需要者から高く評価。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0092/index.html",
+      "fetched_at": "2026-11-16T14:03:05.422Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 93,
+      "name_ja": "大竹いちじく",
+      "registration_date": "令和2年3月30日",
+      "production_area_text": "秋田県にかほ市",
+      "prefecture_codes": [
+        "05"
+      ],
+      "producer_group": "秋田県にかほ市大竹字下後24大竹いちじくの会",
+      "characteristics_ja": "熟しても果皮が緑色を保つ小ぶりのいちじくで、果皮を付けたまま食べることが可能。主な用途は加工用で、完熟前の実が固い状態で収穫し、サイズ別出荷を徹底している。色合いの良さ、香りが高く上品な甘さ、煮崩れしない適度な固さが、各種加工品の原料に適していると評価され、他産地の加工用いちじくより高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0093/index.html",
+      "fetched_at": "2026-11-16T14:03:07.428Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 94,
+      "name_ja": "八代特産晩白柚",
+      "registration_date": "令和2年3月30日",
+      "production_area_text": "熊本県八代市、熊本県八代郡氷川町",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県八代市西片町1525-1八代GIブランド推進協議会",
+      "characteristics_ja": "大きな物は4kgを越える文旦系の大型柑橘。柑橘系の爽やかな香りが強く、ほどよい甘みと爽やかな酸味を有し食味に優れる。八代地域の冬の代表的果実として親しまれ、お歳暮など贈答品としても市場から評価を得ている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0094/index.html",
+      "fetched_at": "2026-11-16T14:03:09.452Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 95,
+      "name_ja": "八代生姜",
+      "registration_date": "令和2年3月30日",
+      "production_area_text": "熊本県八代市、熊本県八代郡氷川町、宇城市小川町海東地区、下益城郡美里町中央地区",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県八代市西片町1525-1八代地域農業協同組合",
+      "characteristics_ja": "肥大した塊茎の丁寧なトリミング成形と、厳しい出荷基準によって、凹凸が少なく病害虫等の被害や傷みが無い、色艶の良い外観とみずみずしく辛みの少ない食味が特徴の生姜。品質の良さと周年出荷出来ることが市場において高く評価され、一般的な生姜に比べて3割以上高値で取引される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0095/index.html",
+      "fetched_at": "2026-11-16T14:03:11.478Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 96,
+      "name_ja": "物部ゆず",
+      "registration_date": "令和2年6月29日",
+      "production_area_text": "高知県香美市（注）香美市は、平成18年3月1日に物部村、香北町及び土佐山田町が合併してできた行政区画である。",
+      "prefecture_codes": [
+        "39"
+      ],
+      "producer_group": "高知県高知市五台山5015番地1高知県農業協同組合公式ページ",
+      "characteristics_ja": "キズが少なく外観が美しい、棚持ちの良い青果用に特化したゆず。青果用ゆずは栽培管理に手間がかかるため、全国平均の青果率は18%であるが、「物部ゆず」は69%（平成29年）と青果率の高さが際立っている。取引市場から、長期間安定供給、選果選別の徹底、棚持の良さなどが高く評価され、「物部ゆず」指定での注文も多い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0096/index.html",
+      "fetched_at": "2026-11-16T14:03:13.188Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 97,
+      "name_ja": "福山のくわい",
+      "registration_date": "令和2年6月29日",
+      "production_area_text": "広島県福山市",
+      "prefecture_codes": [
+        "34"
+      ],
+      "producer_group": "広島県福山市花園町二丁目7番1号福山市農業協同組合公式ページ",
+      "characteristics_ja": "表面の青色が鮮やかな美しい外観、ほっこりとした食感が優れているくわい。お節料理における縁起の良い食材として需要が高く、また、品質の維持、長年にわたる安定した供給、厳しい選果体制などが市場関係者から高い評価を受けている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0097/index.html",
+      "fetched_at": "2026-11-16T14:03:15.185Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 98,
+      "name_ja": "富山干柿",
+      "registration_date": "令和2年8月19日",
+      "production_area_text": "平成16年10月31日時点における行政区画名としての富山県西砺波郡福光町及び東砺波郡城端町（現在の富山県南砺市内の一部）",
+      "prefecture_codes": [
+        "16"
+      ],
+      "producer_group": "富山県南砺市高宮1248農事組合法人富山干柿出荷組合連合会公式ページ",
+      "characteristics_ja": "旧福光町及び旧城端町で約300年以上前から栽培している産地固有品種の柿である「三社」を原料とした干柿である。飴色で砲弾型のずしりとする大きさといった外観上のほか、強い甘みと歯ごたえをもった味と食感が特徴である。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0098/index.html",
+      "fetched_at": "2026-11-16T14:03:17.188Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 99,
+      "name_ja": "山形ラ・フランス",
+      "registration_date": "令和2年8月19日",
+      "production_area_text": "山形県",
+      "prefecture_codes": [
+        "06"
+      ],
+      "producer_group": "山形県山形市松波二丁目8番1号山形県「ラ・フランス」振興協議会公式ページ",
+      "characteristics_ja": "剪定・摘果の栽培管理や追熟の期間を踏まえた適切な時期での出荷を徹底している。ち密な果肉、果汁の多さ、独特の芳香で食味が良いというラ・フランス品種の特有の品質が存分に発揮されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0099/index.html",
+      "fetched_at": "2026-11-16T14:03:19.206Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 100,
+      "name_ja": "徳地やまのいも",
+      "registration_date": "令和2年11月18日",
+      "production_area_text": "平成17年9月30日における行政区画名としての山口県佐波郡徳地町（現山口県山口市徳地地区）",
+      "prefecture_codes": [
+        "35"
+      ],
+      "producer_group": "山口県山口市小郡下郷2139番地山口県農業協同組合",
+      "characteristics_ja": "首部が短く肩の広い仏掌型あるいは拳型で周辺部が波状になり、外皮は滑らかで可食部の髭根が少ないのが特徴で、すりおろしたときの粘りが強い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0100/index.html",
+      "fetched_at": "2026-11-16T14:03:21.204Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 101,
+      "name_ja": "網走湖産しじみ貝",
+      "registration_date": "令和2年11月18日",
+      "production_area_text": "北海道網走市及び網走郡大空町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道網走市大曲1丁目7番1号西網走漁業協同組合公式ページ",
+      "characteristics_ja": "網走の冷涼な気候で、約7年以上かけて育った大粒なヤマトシジミで、北海道内のしじみ生産のパイオニアとして知られる。色・艶が良く食べごたえがある人気食材のため、全国平均の約1.5倍の高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0101/index.html",
+      "fetched_at": "2026-11-16T14:03:23.190Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 102,
+      "name_ja": "えらぶゆり",
+      "registration_date": "令和2年11月18日",
+      "production_area_text": "鹿児島県大島郡和泊町及び知名町",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県大島郡和泊町和泊185-1沖永良部花き専門農業協同組合公式ページ鹿児島県大島郡龍郷町浦111-1あまみ農業協同組合公式ページ",
+      "characteristics_ja": "沖永良部島などに自生していたテッポウユリから繁殖・育種された、ほのかな香りを持つ純白の花色で、葉の形が丸みを帯びているゆり。香りが強すぎず凛とした姿から冠婚葬祭に向くと評価され、年末年始の正月花、春彼岸の墓参りなどに欠かせない花となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0102/index.html",
+      "fetched_at": "2026-11-16T14:03:25.177Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 103,
+      "name_ja": "西浦みかん寿太郎",
+      "registration_date": "令和2年11月18日",
+      "production_area_text": "静岡県沼津市三浦（さんうら）地区（静浦、内浦、西浦）",
+      "prefecture_codes": [
+        "22"
+      ],
+      "producer_group": "静岡県沼津市下香貫字上障子415-1富士伊豆農業協同組合公式ページ",
+      "characteristics_ja": "一般的なミカンに比べ、糖度（甘さ）と酸度（クエン酸）のバランスが良い食味が特徴である。果実は、青島温州よりひとまわり小さく、果皮はやや薄く、浮き皮が少ない。また、青島温州に比べ、糖度と酸度が高く、味が濃いのが特徴である。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0103/index.html",
+      "fetched_at": "2026-11-16T14:03:27.177Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 104,
+      "name_ja": "河北せり",
+      "registration_date": "令和2年12月23日",
+      "production_area_text": "平成17年3月31日における行政区画名としての宮城県桃生郡河北町（現宮城県石巻市相野谷、中島、皿貝、馬鞍及び小船越）",
+      "prefecture_codes": [
+        "04"
+      ],
+      "producer_group": "宮城県石巻市小船越字山畑390河北せり振興協議会",
+      "characteristics_ja": "「河北せり」は、可食部の茎葉長が他産地の一般的なせりと比べて長く、鮮度保持に優れたせりである。茎葉長50cm以上も少なくない。 地元石巻では古くから漬物やお浸しで根に近い茎部の食感が好まれてきたため、可食部である茎葉長の長さと太さが市場関係者から評価されてきた。また、丁寧な調製作業や、鮮度保持された優れた外観の茎葉が評価されている。 「河北せり」の中でも栽培期間が長い上に収穫期間が短く、鮮度保持が難しい春のせりの生産量は全国でも少なく、石巻市場における春せりの取扱いは「河北せり」のみで、貴重な地元産品となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0104/index.html",
+      "fetched_at": "2026-11-16T14:03:29.180Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 105,
+      "name_ja": "清水森ナンバ",
+      "registration_date": "令和2年12月23日",
+      "production_area_text": "青森県弘前市、平川市、中津軽郡西目屋村、南津軽郡田舎館村及び大鰐町",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県弘前市亀甲町61在来津軽「清水森ナンバ」ブランド確立研究会公式ページ",
+      "characteristics_ja": "青森県弘前市周辺で江戸時代から受け継がれてきた、大長型で肩部が張った独特な果形が特徴の弘前在来トウガラシである。辛味成分であるカプサイシノイド含量が少なく、甘味を含んだまろやかな辛味と独特の風味を持ち、他の食材との相性に優れ、香辛料としての用途も多い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0105/index.html",
+      "fetched_at": "2026-11-16T14:03:31.192Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 106,
+      "name_ja": "甲子柿",
+      "registration_date": "令和3年3月12日",
+      "production_area_text": "岩手県釜石市",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県釜石市甲子町8-154甲子柿の里生産組合",
+      "characteristics_ja": "甲子柿は、岩手県釜石市甲子町を中心に、伝統製法で渋抜きされた、完熟トマトのような鮮紅色をし、ゼリーのような食感が特長の柿である。渋柿を室（むろ）の中に入れ、煙で燻す燻煙脱渋法で甘くした柿は甲子柿のみで、その珍しさが評価されている。古くから釜石地方独特の秋の味として親しまれてきた伝統産品である。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0106/index.html",
+      "fetched_at": "2026-11-16T14:03:33.197Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 107,
+      "name_ja": "ルックガン ライチ",
+      "registration_date": "令和3年3月12日",
+      "production_area_text": "ベトナム国バックジャン省ルックガン県のチュ町、ギアホーコミューン（現「チュ町」）、ドンコックコミューン、ビエンソンコミューン、ビエンドンコミューン、ジャップソンコミューン、ホンジャンコミューン、キエンラオコミューン、キエンタインコミューン、ミーアンコミューン、ナムズオンコミューン、フィディエンコミューン、フオンソンコミューン、クィソンコミューン、タンホアコミューン、タンラップコミューン、タンモックコミューン、タンクアンコミューン、タインハイコミューン及びツーフウコミューン",
+      "prefecture_codes": [],
+      "producer_group": "ベトナムバックジャン省ルックガン県チュ町農業農村開発部ルックガン ティエウライチ生産消費協会",
+      "characteristics_ja": "ルックガンライチは、他のベトナムの栽培地域のライチと比較して、大きく、甘みが強いライチである。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0107/index.html",
+      "fetched_at": "2026-11-16T14:03:35.175Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 108,
+      "name_ja": "わかやま布引だいこん",
+      "registration_date": "令和3年5月31日",
+      "production_area_text": "和歌山県和歌山市布引地区、内原地区、紀三井寺地区、毛見地区",
+      "prefecture_codes": [
+        "30"
+      ],
+      "producer_group": "和歌山県和歌山市美園町5丁目1番地の1和歌山県農業協同組合公式ページ",
+      "characteristics_ja": "生産地である和歌山市布引地区、内原地区、紀三井寺地区、毛見地区の砂質土壌で生産される青首大根で、根部の上から下まで太さがそろいヒゲ根が少なく、毛穴が浅く肌のきめが細かい。また、市場関係者からも、産品の品質の良さが評価され、高値での取引に繋がっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0108/index.html",
+      "fetched_at": "2026-11-16T14:03:37.194Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 109,
+      "name_ja": "大口れんこん",
+      "registration_date": "令和3年5月31日",
+      "production_area_text": "明治22年3月31日における行政区画名としての新潟県南蒲原郡大口村、池之島村、押切新田、思川新田、大曲戸村、大曲戸新田、 灰島新田、中興野、坪根村（現長岡市中之島上通地区）",
+      "prefecture_codes": [
+        "15"
+      ],
+      "producer_group": "新潟県長岡市中之島773番地 えちご中越農業協同組合なんかん南営農センター内大口れんこん生産組合",
+      "characteristics_ja": "厳しい出荷基準により、傷みがなく、穴に一切泥が入っていないれんこんを出荷しており、調理しても白い果肉の黒紫色化が起こりにくい。果肉の白さや、食感がシャキシャキとして歯ごたえがあり、甘み・旨味・風味を感じられる点が評価され、産地指定での注文が増加している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0109/index.html",
+      "fetched_at": "2026-11-16T14:03:39.188Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 110,
+      "name_ja": "ビントゥアン ドラゴンフルーツ",
+      "registration_date": "令和3年10月7日",
+      "production_area_text": "ベトナム国ビントゥアン省のハムタン県、ハムトゥアンナム県、ハムトゥアンバック県、バックビン県及びファンティエット市",
+      "prefecture_codes": [],
+      "producer_group": "ベトナムビントゥアン省ファンティエット市トゥコアフアン通り17号ビントゥアンドラゴンフルーツ協会",
+      "characteristics_ja": "ビントゥアンドラゴンフルーツは、ベトナムの他の栽培地域のドラゴンフルーツと比較して、甘みが強く、酸味が弱いドラゴンフルーツである。ビントゥアン省に次いでドラゴンフルーツの生産量の多いロンアン省で栽培されるドラゴンフルーツと比べて、平均総糖度は約10%高く、平均総酸度は約9%低い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0110/index.html",
+      "fetched_at": "2026-11-16T14:03:41.176Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 111,
+      "name_ja": "くまもと塩トマト",
+      "registration_date": "令和3年10月7日",
+      "production_area_text": "熊本県八代市、八代郡氷川町及び宇城市の干拓地",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県八代市西片町1525-1八代GIブランド推進協議会熊本県宇城市不知火町長崎79不知火塩トマト出荷者協議会",
+      "characteristics_ja": "大玉品種でありながら、果実1個あたりの重量が30g～150gと小さく、糖類、遊離アミノ酸の含有量が高いトマト。糖度が8度以上あり、皮が固く、肉厚で、甘みが強く、希少性が高いため、一般の大玉トマトの3倍以上の高単価で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0111/index.html",
+      "fetched_at": "2026-11-16T14:03:43.211Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 112,
+      "name_ja": "氷見稲積梅",
+      "registration_date": "令和4年2月3日",
+      "production_area_text": "富山県氷見市",
+      "prefecture_codes": [
+        "16"
+      ],
+      "producer_group": "富山県氷見市稲積355-2特産氷見稲積梅生産組合富山県氷見市間島1-3稲積梅の里振興会",
+      "characteristics_ja": "短楕円の球状で果頂部は少し尖り、大きさは中玉で18～25gが全体の約半分を占め、果皮色は淡緑色で毛茸（もうじ）が多い。種子が小さく、果肉が厚いため、梅干しに加工する際も裂皮しにくく、着色良く仕上がり、ほどよい酸味となると評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0112/index.html",
+      "fetched_at": "2026-11-16T14:03:45.232Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 113,
+      "name_ja": "阿久津曲がりねぎ",
+      "registration_date": "令和4年2月3日",
+      "production_area_text": "福島県郡山市",
+      "prefecture_codes": [
+        "07"
+      ],
+      "producer_group": "福島県郡山市阿久津町字舘側50阿久津曲がりねぎ保存会",
+      "characteristics_ja": "軟白部が甘く、軟らかく、旨味が強い。市販品のねぎと比較して、旨味系アミノ酸(グルタミン酸、アスパラギン酸)が約1.8倍、糖度も約1.7倍多く含まれている。他の郡山産ねぎに比べて3割程度高値で取引されており、「全国ネギサミット」でも柔らかくて甘いと好評を得ている。平成20年「郡山ブランド認証産品」の認証を受けた。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0113/index.html",
+      "fetched_at": "2026-11-16T14:03:47.235Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 114,
+      "name_ja": "広田湾産イシカゲ貝",
+      "registration_date": "令和4年2月3日",
+      "production_area_text": "岩手県陸前高田市広田湾",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県陸前高田市広田町字泊102番地4広田湾漁業協同組合公式ページ",
+      "characteristics_ja": "殻表は濃い赤茶色で、形はふっくらとしており、クリーム色の足の部分を食す。遊離アミノ酸の割合が高く、弾力があり、甘みと旨味が特徴。鮮度が良く、特有の甘みがあり、希少価値が高く、都内の高級料亭や寿司店で欠かせない商品となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0114/index.html",
+      "fetched_at": "2026-11-16T14:03:49.257Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 115,
+      "name_ja": "種子島安納いも",
+      "registration_date": "令和4年3月2日",
+      "production_area_text": "鹿児島県西之表市、熊毛郡中種子町及び南種子町",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県熊毛郡中種子町野間5297番地8一般社団法人安納いもブランド推進本部公式ページ",
+      "characteristics_ja": "加熱した時のねっとりとした食感と蜜がでるほどの甘さが特徴で、他の一般的な青果用さつまいもと比べ糖度が高く、澱粉含有量が低い 。ねっとり系焼き芋人気の火付け役として需要が高く、他の一般的な青果用さつまいもと比較して2～5割程度高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0115/index.html",
+      "fetched_at": "2026-11-16T14:03:51.263Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 116,
+      "name_ja": "豊橋なんぶとうがん",
+      "registration_date": "令和4年3月2日",
+      "production_area_text": "愛知県豊橋市",
+      "prefecture_codes": [
+        "23"
+      ],
+      "producer_group": "愛知県豊橋市野依町字西川5豊橋農業協同組合公式ページ",
+      "characteristics_ja": "収穫後一時保管し、着色ムラが少なく、光沢のある鮮やかな外観を有する冬瓜を長期出荷している。全国2位の生産量である愛知県の中で約6割を占め、傷が少なく、カット販売時にロスが少ない点も高く評価され、他産地と比べ1～3割程度高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0116/index.html",
+      "fetched_at": "2026-11-16T14:03:53.276Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 117,
+      "name_ja": "はかた地どり",
+      "registration_date": "令和4年3月31日",
+      "production_area_text": "福岡県",
+      "prefecture_codes": [
+        "40"
+      ],
+      "producer_group": "福岡市中央区天神4丁目5番23号福岡県はかた地どり推進協議会公式ページ",
+      "characteristics_ja": "うま味成分であるイノシン酸を多く含み、食味が良いうえ、身が締まっていて、程良い弾力と歯ごたえがある。煮炊き料理などで煮崩れが起こりにくいことから、「水炊き」や「がめ煮」などの福岡県の郷土料理に良く合うものとなっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0117/index.html",
+      "fetched_at": "2026-11-16T14:03:55.297Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 118,
+      "name_ja": "川俣シャモ",
+      "registration_date": "令和4年3月31日",
+      "production_area_text": "福島県伊達郡川俣町",
+      "prefecture_codes": [
+        "07"
+      ],
+      "producer_group": "福島県伊達郡川俣町字五百田30川俣シャモ振興会",
+      "characteristics_ja": "粗脂肪含量が多く、水分含量が低いことから、脂が乗って食味が良く、また、脂肪酸組成比ではオレイン酸の比率が高いため肉の風味が良い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0118/index.html",
+      "fetched_at": "2026-11-16T14:03:57.306Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 119,
+      "name_ja": "あけぼの大豆",
+      "registration_date": "令和4年3月31日",
+      "production_area_text": "山梨県南巨摩郡身延町",
+      "prefecture_codes": [
+        "19"
+      ],
+      "producer_group": "山梨県南巨摩郡身延町切石350番地身延町あけぼの大豆振興協議会公式ページ",
+      "characteristics_ja": "大粒で甘みが強く、100年以上栽培されてきた大豆。10粒で6寸になるため、「十六寸（とうろくすん）」と呼ばれていたほど大粒で、糖類含有量が他品種に比べ2割多く、特に砂糖の主成分であるショ糖含有量は他品種に比べ4割多く含み、甘味が強い。希少性や品質の高さにより、地元JAの買取価格は普通大豆の全国入札取引平均価格より約2～4倍ほど高値で取引される。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0119/index.html",
+      "fetched_at": "2026-11-16T14:03:59.301Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 120,
+      "name_ja": "ところピンクにんにく",
+      "registration_date": "令和4年3月31日",
+      "production_area_text": "北海道北見市常呂町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道北見市常呂町字常呂608番地常呂町農業協同組合公式ページ",
+      "characteristics_ja": "外皮はピンク色を呈し、にんにく本来の風味や香りが強く、生で食した時のピリリとした強い辛みが特徴。薬効成分が豊富であるとして医薬品の原材料にも使われており、他産地と比べ高い評価を受けている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0120/index.html",
+      "fetched_at": "2026-11-16T14:04:01.309Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 121,
+      "name_ja": "女山大根",
+      "registration_date": "令和4年6月29日",
+      "production_area_text": "佐賀県多久市西多久町",
+      "prefecture_codes": [
+        "41"
+      ],
+      "producer_group": "佐賀県多久市西多久町大字板屋6157-4一般社団法人幡船の里公式ページ",
+      "characteristics_ja": "アントシアニンを含む、美しい赤紫色をした赤首大根で、成長すると4～5kgになり大きいものは10kgを超えるが肉質は緻密で「す」が入りにくい。一般の青首大根に比べ糖度が高く、特徴的な色と煮崩れしにくい特徴から、煮物のほか汁物や和え物など料理の具材として珍重されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0121/index.html",
+      "fetched_at": "2026-11-16T14:04:03.314Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 122,
+      "name_ja": "近江日野産日野菜",
+      "registration_date": "令和4年10月21日",
+      "production_area_text": "滋賀県蒲生郡日野町",
+      "prefecture_codes": [
+        "25"
+      ],
+      "producer_group": "滋賀県東近江市八日市町1-17グリーン近江農業協同組合公式ページ",
+      "characteristics_ja": "ほっそりとした形と酢のみで安定的にさくら色を発色するほど根の上部まで濃い赤紫の色調を呈している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0122/index.html",
+      "fetched_at": "2026-11-16T14:04:05.297Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 123,
+      "name_ja": "伊達のあんぽ柿",
+      "registration_date": "令和5年1月31日",
+      "production_area_text": "福島県伊達市、国見町、桑折町、福島市の立子山・飯坂・宮代・岡部・大笹生・大波、川俣町の飯坂、宮城県白石市の越河・大平",
+      "prefecture_codes": [
+        "07",
+        "04"
+      ],
+      "producer_group": "福島県伊達市保原町字7丁目33-3伊達地方あんぽ柿連絡協議会",
+      "characteristics_ja": "色艶の良い鮮やかなオレンジ色の果肉で、柔らかい触感と口当たりの良い食感に加え、上品な甘みを有する。暖簾のように柿を干すオレンジ色のカーテンを連想させる乾燥風景は「柿ばせ」と呼ばれ、生産地における冬の風物詩となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0123/index.html",
+      "fetched_at": "2026-11-16T14:04:07.299Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 124,
+      "name_ja": "サヌキ白みそ",
+      "registration_date": "令和5年1月31日",
+      "production_area_text": "香川県",
+      "prefecture_codes": [
+        "37"
+      ],
+      "producer_group": "香川県高松市丸の内10番27-52号香川県味噌工業協同組合（※「味噌」の「噌」の字については、環境依存文字のため、表示・印字の環境によっては、異なる字 体で表示・印字されることがある。正確な表記はこちら。）",
+      "characteristics_ja": "なめらかで透き通るようなクリーム色の外観を有する低塩多糖の白みそである。古くから香川県の多くの郷土料理に欠かせない食材で、関西圏の白みそ雑煮の原料としても好評を博す。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0124/index.html",
+      "fetched_at": "2026-11-16T14:04:09.297Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 125,
+      "name_ja": "たむらのエゴマ油",
+      "registration_date": "令和5年1月31日",
+      "production_area_text": "福島県田村市",
+      "prefecture_codes": [
+        "07"
+      ],
+      "producer_group": "福島県田村市船引町船引字馬場24-1田村市エゴマ振興協議会",
+      "characteristics_ja": "エゴマ本来の香りが強く、酸化による雑味が少ないことから、生絞り、焙煎ともに食味に優れている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0125/index.html",
+      "fetched_at": "2026-11-16T14:04:11.308Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 126,
+      "name_ja": "飛騨牛",
+      "registration_date": "令和5年1月31日",
+      "production_area_text": "岐阜県",
+      "prefecture_codes": [
+        "21"
+      ],
+      "producer_group": "岐阜県関市西田原字大河原441飛騨牛銘柄推進協議会公式ページ",
+      "characteristics_ja": "「全国和牛能力共進会」で2大会連続最優秀枝肉賞を受賞するなど、その優れた脂肪交雑を含め品質が高い。東京都中央卸売市場食肉市場の和牛去勢平均価格と比較し5・4等級で約2割、3等級で約1割近く高値で取引。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0126/index.html",
+      "fetched_at": "2026-11-16T14:04:13.320Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 127,
+      "name_ja": "阿波尾鶏",
+      "registration_date": "令和5年3月31日",
+      "production_area_text": "徳島県",
+      "prefecture_codes": [
+        "36"
+      ],
+      "producer_group": "徳島県徳島市万代町1丁目1番地徳島県阿波尾鶏ブランド確立対策協議会公式ページ",
+      "characteristics_ja": "肉色は赤みを帯び、適度な歯ごたえがあり、低脂肪でうま味成分を豊富に含む「地鶏肉」である。 徳島では、一般家庭から外食店まで広く使用され、地元の食文化に深く浸透しており、全国の実需者からも高い支持を受け、平成10年度から20年間に渡り、地鶏肉出荷量全国1位となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0127/index.html",
+      "fetched_at": "2026-11-16T14:04:15.343Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 128,
+      "name_ja": "十勝ラクレット",
+      "registration_date": "令和5年3月31日",
+      "production_area_text": "北海道帯広市、河東郡音更町、士幌町、上士幌町、鹿追町、上川郡新得町、清水町、河西郡芽室町、中札内村、更別村、広尾郡大樹町、広尾町、中川郡幕別町、池田町、豊頃町、本別町、足寄郡足寄町、陸別町及び十勝郡浦幌町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道帯広市自由が丘6丁目4-12十勝品質の会",
+      "characteristics_ja": "ナッツや干し草のような熟れた芳醇な香りとさわやかなミルクの香りが感じられるが、刺激臭が少なく、日本人の嗜好に合うさっぱりした食味として需要者から高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0128/index.html",
+      "fetched_at": "2026-11-16T14:04:17.349Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 129,
+      "name_ja": "徳島すだち",
+      "registration_date": "令和5年3月31日",
+      "production_area_text": "徳島県",
+      "prefecture_codes": [
+        "36"
+      ],
+      "producer_group": "徳島県徳島市北佐古一番町5番12号徳島県すだち・ゆこう消費推進協議会",
+      "characteristics_ja": "全国のすだち出荷量の98％を占め、徳島すだちは、果皮が濃い緑色の時期に収穫され、さわやかな香りと酸味を有するため、需要者から高く評価されている。徳島の家庭では、様々な料理の添え物として使われ、飲食店等の需要も高い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0129/index.html",
+      "fetched_at": "2026-11-16T14:04:19.348Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 130,
+      "name_ja": "深蒸し菊川茶",
+      "registration_date": "令和5年3月31日",
+      "production_area_text": "静岡県",
+      "prefecture_codes": [
+        "22"
+      ],
+      "producer_group": "静岡県菊川市堀之内61番地菊川市茶業協会公式ページ",
+      "characteristics_ja": "お茶を淹れると濃厚な黄緑色で、まろやかな味わいを持つ。需要者からは、これらの特性に加え、深みのある豊潤な香りやうま味とコクが高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0130/index.html",
+      "fetched_at": "2026-11-16T14:04:21.373Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 131,
+      "name_ja": "行方かんしょ",
+      "registration_date": "令和5年3月31日",
+      "production_area_text": "行方市、潮来市、鹿嶋市、鉾田市、小美玉市、かすみがうら市",
+      "prefecture_codes": [
+        "08"
+      ],
+      "producer_group": "茨城県行方市麻生1561番地の9行方かんしょブランド推進協議会",
+      "characteristics_ja": "糖度が高く甘みが強い良食味の「青果用かんしょ」である。市場関係者からその品質と供給体制が高く評価されており、東京市場内の出荷場単位では取扱量第1位である。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0131/index.html",
+      "fetched_at": "2026-11-16T14:04:23.361Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 132,
+      "name_ja": "長崎からすみ",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "長崎県",
+      "prefecture_codes": [
+        "42"
+      ],
+      "producer_group": "長崎県長崎市築町1番16号長崎からすみの会",
+      "characteristics_ja": "艶やかな琥珀色で雑味がなく、魚卵そのものから醸し出される濃厚な旨味と香りをもつ。中国・オランダの文化と融合した卓袱料理で使われるなど、長崎の食文化とのつながりも深い。江戸時代から天下三珍として珍重され、贈答品、高級土産及び食通の愛用品としての需要が高い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0132/index.html",
+      "fetched_at": "2026-11-16T14:04:25.383Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 133,
+      "name_ja": "あら川の桃",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "和歌山県紀の川市桃山町及び紀の川市竹房",
+      "prefecture_codes": [
+        "30"
+      ],
+      "producer_group": "和歌山県紀の川市桃山町元376番地あら川の桃振興協議会公式ページ",
+      "characteristics_ja": "外観に優れ良好な食味や数百年に及ぶ歴史と知名度の高さから、卸売市場では高価格で取引。開花期のピンク色の絨毯を敷き詰めたような桃源郷をも思わせる絶景は、多くの観光客が足を運び、この地域の季節を感じさせる風物詩。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0133/index.html",
+      "fetched_at": "2026-11-16T14:04:27.405Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 134,
+      "name_ja": "昭和かすみ草",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "福島県大沼郡昭和村、河沼郡柳津町、大沼郡三島町、大沼郡金山町、大沼郡会津美里町の一部（旧会津高田町、旧本郷町）、会津若松市北会津町、河沼郡会津坂下町、南会津郡南会津町（旧田島町）",
+      "prefecture_codes": [
+        "07"
+      ],
+      "producer_group": "福島県会津若松市扇町三丁目5番地の6会津よつば農業協同組合公式ページ",
+      "characteristics_ja": "小花数が多く出荷後の観賞期間も長い。夏秋期の「かすみそう」として需要者から高く評価されており、高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0134/index.html",
+      "fetched_at": "2026-11-16T14:04:29.386Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 135,
+      "name_ja": "浜中養殖うに",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "北海道厚岸郡浜中町内水面、浜中湾及び琵琶瀬湾",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道厚岸郡浜中町湯沸445番地浜中水産物振興協議会",
+      "characteristics_ja": "身色がオレンジ色に近い濃い黄色で、色や大きさがそろった養殖のエゾバフンウニ。クリーミーな口溶けに苦みや雑味のない濃厚な味わいといった市場等の評価に加え、養殖の強みを生かした生産・出荷戦略により、天然のエゾバフンウニより高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0135/index.html",
+      "fetched_at": "2026-11-16T14:04:31.382Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 136,
+      "name_ja": "鹿沼在来そば",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "栃木県鹿沼市",
+      "prefecture_codes": [
+        "09"
+      ],
+      "producer_group": "栃木県鹿沼市今宮町1688-1 鹿沼市役所内鹿沼そば振興会公式ページ",
+      "characteristics_ja": "鹿沼地域の在来種であり、そば実は一般的なそば実と比較して約80%小粒細実（3.8mm～4.2mm）。殻が薄いため、その分香り成分の基となる甘皮の割合が高くなり、剥き実は香りが豊か。麵にすると高いデンプン質により雑味のない甘さがあり、タンパク質が低いため歯切れも良好。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0136/index.html",
+      "fetched_at": "2026-11-16T14:04:33.368Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 137,
+      "name_ja": "富田林の海老芋",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "大阪府富田林市（彼方、西板持、東板持、南大伴、北大伴、錦織)",
+      "prefecture_codes": [
+        "27"
+      ],
+      "producer_group": "大阪府富田林市彼方1043富田林市海老芋振興協議会",
+      "characteristics_ja": "その名の由来とされる海老のような湾曲した形状と縞模様が特徴である。食味としてのほくほく感の指標である乾物率が他産のものより高く、滑らかな舌触りから高級食材として、通常の里芋より高値で取引され、京都や東京の料亭などから重宝されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0137/index.html",
+      "fetched_at": "2026-11-16T14:04:35.397Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 138,
+      "name_ja": "ドイトンコーヒー",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "タイ王国チェンライ県内のメイ・ファー・ルアン郡とメーサイ郡の境界地域に位置するドイトン開発プロジェクトエリア。北緯20度07分47秒―20度27分17秒、東経99度26分31秒-99度53分37秒の間の、93.515ライ（149.62平方キロメートル）の範囲",
+      "prefecture_codes": [],
+      "producer_group": "タイ王国チェンライ県メイ・ファー・ルアン郡メイ・ファー・ルアン地区多目的ビルメイ・ファー・ルアン・ファウンデーション・アンダー・ロイヤル・パトロネージ公式ページ",
+      "characteristics_ja": "王室主導のプロジェクトであること、タイ国GIへの登録、麻薬撲滅への貢献によりUNODC（国際連合薬物犯罪事務所）から認定を受けるなど、団体の取組みは国内外で高く評価されており、タイ国内市場において、同種の一般的なコーヒーに比して2倍から2.5倍の程度の価格で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0138/index.html",
+      "fetched_at": "2026-11-16T14:04:37.395Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 139,
+      "name_ja": "ドイチャンコーヒー",
+      "registration_date": "令和5年7月20日",
+      "production_area_text": "海抜1000メートルから1700メートルに位置する、タイ王国チェンライ県メースアイ郡ワーウィー地区、ドイチャン村及びバーンマイパタナ村",
+      "prefecture_codes": [],
+      "producer_group": "タイ王国チェンライ県メースアイ郡ワーウィー地区三丁目787番地ウィサーハギットシュムショングルム ドイチャーンコーヒーハウス バーン ドーイチャーン ムー3",
+      "characteristics_ja": "他の一般的な産地の同種のコーヒーに比して、カフェイン量が少なく（「ドイチャンコーヒー」は生豆の状態で1.1%未満）、甘い香りのするコーヒーである。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0139/index.html",
+      "fetched_at": "2026-11-16T14:04:39.416Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 140,
+      "name_ja": "ぐしちゃんピーマン",
+      "registration_date": "令和6年1月29日",
+      "production_area_text": "沖縄県島尻郡八重瀬町",
+      "prefecture_codes": [
+        "47"
+      ],
+      "producer_group": "沖縄県那覇市壺川2丁目9番地1沖縄県農業協同組合公式ページ",
+      "characteristics_ja": "大玉肉厚で光沢があり、リンゴのような甘さとシャキシャキとした食感で、苦みが少なく生で食べてもおいしいと需要者から高く評価されている。ぐしちゃんピーマンの農業産出額もその割合も増加しているなど、地域農業を牽引している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0140/index.html",
+      "fetched_at": "2026-11-16T14:04:41.437Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 141,
+      "name_ja": "大野豆",
+      "registration_date": "令和6年1月29日",
+      "production_area_text": "香川県高松市香川町大野、香川町寺井及び寺井町",
+      "prefecture_codes": [
+        "37"
+      ],
+      "producer_group": "香川県高松市香川町大野1329-1大野豆プロジェクト",
+      "characteristics_ja": "⼀般的な⼀⼨そらまめと⽐べて、⼩粒で⽪が薄く柔らかいため咀嚼しやすい。古くから郷⼟料理の「押し抜き寿司」や「しょうゆ⾖」の原料として重宝され、近年の⽣産復活後は地元⼩中学校の給⾷にも採⽤されるなど地元に⽋かせない産品",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0141/index.html",
+      "fetched_at": "2026-11-16T14:04:43.114Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 142,
+      "name_ja": "⻘森の⿊にんにく",
+      "registration_date": "令和6年1月29日",
+      "production_area_text": "青森県",
+      "prefecture_codes": [
+        "02"
+      ],
+      "producer_group": "青森県上北郡おいらせ町木崎158番地協同組合青森県黒にんにく協会公式ページ",
+      "characteristics_ja": "可⾷部は⿊⾊をしており、ドライフルーツのような⾷感と⽢酸っぱい⾷味を持ち、免疫や脳機能等に関与する機能性成分を多く含有。ブランド化と海外25 か国への輸出実績が認められており、平成30 年度には地産地消等優良活動表彰における農林⽔産⼤⾂賞を受賞",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0142/index.html",
+      "fetched_at": "2026-11-16T14:04:45.124Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 143,
+      "name_ja": "備前黒皮かぼちゃ",
+      "registration_date": "令和6年1月29日",
+      "production_area_text": "岡山県瀬戸内市",
+      "prefecture_codes": [
+        "33"
+      ],
+      "producer_group": "岡山県瀬戸内市長船町東須恵1373-5 株式会社大町内備前黒皮かぼちゃ振興協議会公式ページ",
+      "characteristics_ja": "濃緑⾊で、縦溝が深く、他の⿊⽪かぼちゃより、ややこぶが多い外観。果⽪・果⾁硬度が低く含⽔率が⾼いため、煮くずれしにくく滑らかな⾷感を持つ。近隣の地域にはない在来の⽇本カボチャとしての伝統及び希少性から、⾼値で取引されているなど、需要者から⾼く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0143/index.html",
+      "fetched_at": "2026-11-16T14:04:47.127Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 144,
+      "name_ja": "淡路島3年とらふぐ",
+      "registration_date": "令和6年1月29日",
+      "production_area_text": "兵庫県淡路島福良湾",
+      "prefecture_codes": [
+        "28"
+      ],
+      "producer_group": "兵庫県南あわじ市福良丙28福良漁業協同組合公式ページ",
+      "characteristics_ja": "一般的な養殖とらふぐの1.5～2倍と大きく、引き締まった身質と歯ごたえ、濃厚な味などが需要者から評価され高値で取引。「とらふぐ」目当ての観光客が増えるなど、冬の淡路島を代表するブランドとして定着",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0144/index.html",
+      "fetched_at": "2026-11-16T14:04:49.125Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 145,
+      "name_ja": "西わらび",
+      "registration_date": "令和6年1月29日",
+      "production_area_text": "岩手県和賀郡西和賀町",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県和賀郡西和賀町沢内字太田2地割81番地1西和賀わらび生産販売ネットワーク",
+      "characteristics_ja": "太くて長いわらびで、水煮にすると「とろっ」とした食感で柔らかく、うま味成分が豊富でアクやスジが極めて少ない。他産地のわらびに比べ高値で取引されるなど、需要者から高く評価されるとともに、地域の食文化とのつながりも深い。「西わらび」の根茎についても、地域の特産品である「わらび餅」などの原料として活用されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0145/index.html",
+      "fetched_at": "2026-11-16T14:04:51.124Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 146,
+      "name_ja": "いしり・いしる",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "石川県輪島市、珠洲市、七尾市、能登町、穴水町及び志賀町",
+      "prefecture_codes": [
+        "17"
+      ],
+      "producer_group": "石川県鳳珠郡能登町字宇出津ヲ字1番地12能登町商工会内能登いしり・いしる生産者協議会公式ページ",
+      "characteristics_ja": "原料がもつ天然の発酵力をいかして長期間発酵・熟成させる特色ある伝統的製法が、「いしり」の豊かな旨みと独特の風味を生み出しており、日本三大魚醤油の1つとして認知されている。「いしりの貝焼き」や「べん漬け」などの郷土料理等に欠かせない万能調味料として定着している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0146/index.html",
+      "fetched_at": "2026-11-16T14:04:53.122Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 147,
+      "name_ja": "中城島にんじん",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "沖縄県中頭郡中城村",
+      "prefecture_codes": [
+        "47"
+      ],
+      "producer_group": "沖縄県中頭郡中城村字当間585番地1中城村野菜産地協議会",
+      "characteristics_ja": "鮮やかな黄色の根色とごぼうのような細長い形状が特徴。古くから沖縄県の薬膳料理や郷土料理に欠かせない食材として重宝されており、地域の食文化に深く浸透。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0147/index.html",
+      "fetched_at": "2026-11-16T14:04:55.132Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 148,
+      "name_ja": "種子島レザーリーフファン",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "鹿児島県西之表市、熊毛郡中種子町及び南種子町",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県熊毛郡中種子町野間5281番地種子屋久農業協同組合公式ページ",
+      "characteristics_ja": "ツヤのある濃緑の葉色と左右対称の形状を有し、葉の変色や欠けが少なく日持ちも良好である。国内産を牽引する随一の出荷量を誇り、品質の高さから格式が求められる冠婚葬祭等で重宝されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0148/index.html",
+      "fetched_at": "2026-11-16T14:04:56.842Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 149,
+      "name_ja": "仙台せり",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "宮城県名取市（旧増田町）、仙台市太白区",
+      "prefecture_codes": [
+        "04"
+      ],
+      "producer_group": "宮城県名取市増田字柳田80仙台せり振興協議会",
+      "characteristics_ja": "葉茎の鮮やかな緑色と根の白さとのコントラストが美しく、さわやかな香りと豊かな味わい、シャキシャキとした歯切れのよい食感を有する。伝統行事や郷土料理に用いられ、地域の風習や食文化に欠かせない伝統食材として定着している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0149/index.html",
+      "fetched_at": "2026-11-16T14:04:58.823Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 150,
+      "name_ja": "水口かんぴょう",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "滋賀県甲賀市水口町",
+      "prefecture_codes": [
+        "25"
+      ],
+      "producer_group": "滋賀県甲賀市水口町水口6111-1甲賀農業協同組合公式ページ",
+      "characteristics_ja": "調理した際に、やわらかく、味がよく染み込むのが特徴。江戸時代から「かんぴょう」の名産地とされ、春の祭礼などで食べられている郷土料理「宇川ずし」には欠かせない食材としてふんだんに使われるなど、地元の食材として代々受け継がれ地域の食文化として根付いている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0150/index.html",
+      "fetched_at": "2026-11-16T14:05:00.839Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 151,
+      "name_ja": "やまえ栗",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "熊本県球磨郡山江村",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県球磨郡山江村大字山田甲1356番地の1やまえ栗振興協議会公式ページ",
+      "characteristics_ja": "甘みの強さや栗本来の風味や香り等がパティシエや料理人から高く評価されており、やまえ栗を使った菓子等が高級クルーズトレインや国際線ファーストクラスのデザートとして使われている。山江村と言えばやまえ栗との認識が需要者に定着しており、村の観光・経済を支える特産品となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0151/index.html",
+      "fetched_at": "2026-11-16T14:05:02.820Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 152,
+      "name_ja": "長州黒かしわ",
+      "registration_date": "令和6年3月27日",
+      "production_area_text": "山口県長門市、美祢市",
+      "prefecture_codes": [
+        "35"
+      ],
+      "producer_group": "山口県長門市東深川1859-1深川養鶏農業協同組合公式ページ",
+      "characteristics_ja": "適度な⻭ごたえを残しながら柔らかく、うま味成分イノシン酸や疲労回復成分「イミダゾールジペプチド」を多く含む⼭⼝県初の「地鶏⾁」。「焼き⿃のまち」⻑⾨市の観光における⾷の名物として浸透しているばかりでなく、⼭⼝県オリジナル地鶏として、その良好な⾷味から県内外の流通業者、飲⾷店、宿泊施設などで重宝されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0152/index.html",
+      "fetched_at": "2026-11-16T14:05:04.532Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 153,
+      "name_ja": "伯州美人",
+      "registration_date": "令和6年8月27日",
+      "production_area_text": "鳥取県米子市、境港市及びその周辺の大山山麓（鳥取県西伯郡日吉津村、南部町、伯耆町、大山町、同県日野郡日南町、日野町、江府町）",
+      "prefecture_codes": [
+        "31"
+      ],
+      "producer_group": "鳥取県米子市東福原1-5-16鳥取西部農業協同組合公式ページ",
+      "characteristics_ja": "軟白部分が太くて柔らかく、加熱すると甘くとろけるような食感をもつ。食味重視のブランドねぎとして需要者から高く評価されており、一般的な白ねぎより高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0153/index.html",
+      "fetched_at": "2026-11-16T14:05:06.215Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 154,
+      "name_ja": "揖保乃糸",
+      "registration_date": "令和6年8月27日",
+      "production_area_text": "兵庫県",
+      "prefecture_codes": [
+        "28"
+      ],
+      "producer_group": "兵庫県たつの市龍野町富永219番地の2兵庫県手延素麵協同組合公式ページ",
+      "characteristics_ja": "茹で伸びしにくく滑らかな舌触りとコシのある歯切れの良い食感を有する。手延素麺では日本一の生産量を誇るなど、名品として高い認知を得ている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0154/index.html",
+      "fetched_at": "2026-11-16T14:05:07.902Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 155,
+      "name_ja": "ちんすこう",
+      "registration_date": "令和6年8月27日",
+      "production_area_text": "沖縄県",
+      "prefecture_codes": [
+        "47"
+      ],
+      "producer_group": "沖縄県那覇市久米2丁目2番10号 中小企業振興会館3階 那覇商工会議所内沖縄県観光おみやげ品公正取引協議会",
+      "characteristics_ja": "「ちんすこう」は、サクサクとした食感と口溶けの良さを併せもち、濃厚で独特の風味をもつ沖縄の伝統的な焼き菓子である。そのルーツは琉球王朝時代までさかのぼり、現在は沖縄らしい土産品として人気が高く、全国的な知名度を有している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0155/index.html",
+      "fetched_at": "2026-11-16T14:05:09.906Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 156,
+      "name_ja": "フアイムン・パイナップル",
+      "registration_date": "令和6年8月27日",
+      "production_area_text": "タイ王国ウッタラディット県ナムパート郡フアイムン地区、ナムパイ地区一帯",
+      "prefecture_codes": [],
+      "producer_group": "タイ王国ウッタラディット県53110ナムパート郡フアイムン地区2丁目111/40番地ウィサーハギットシュムション プーパリット サッパロット フアイムン クロップウォンジョーン",
+      "characteristics_ja": "生産地域内で栽培されたパイナップルを株分けして生産を繰り返しており、他の産地に比して糖度が高く、甘みが強く食味が良い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0156/index.html",
+      "fetched_at": "2026-11-16T14:05:11.904Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 157,
+      "name_ja": "かづの牛",
+      "registration_date": "令和7年1月30日",
+      "production_area_text": "秋田県鹿角市及び鹿角郡小坂町",
+      "prefecture_codes": [
+        "05"
+      ],
+      "producer_group": "秋田県鹿角市花輪字荒田4番地1かづの牛振興協議会",
+      "characteristics_ja": "希少な日本短角種。脂肪分が少なく、美味しさのもととなる遊離アミノ酸を多く含むことが特徴。 適度な歯ごたえや、噛むごとに増す味わいが実需者や消費者から高評価。全国的に短角種の生産が減少傾向にある中、出荷頭数は増加傾向。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0157/index.html",
+      "fetched_at": "2026-11-16T14:05:13.906Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 159,
+      "name_ja": "豊橋花穂",
+      "registration_date": "令和7年1月30日",
+      "production_area_text": "愛知県豊橋市、豊川市行明町、豊川市伊奈町、豊川市御津町、新城市作手清岳",
+      "prefecture_codes": [
+        "23"
+      ],
+      "producer_group": "愛知県豊橋市高洲町字小島103-1豊橋温室園芸農業協同組合公式ページ",
+      "characteristics_ja": "鮮やかな赤紫色の花弁とさわやかな香りを持つ紫蘇花穂である。品質の高さと周年供給体制が高く評価され、国内では東京中央卸売市場における花穂の取扱量のトップを誇る。20年ほど前からEUやアメリカなど複数の国に輸出、近年の日本食ブームで引き合いが強くなっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0159/index.html",
+      "fetched_at": "2026-11-16T14:05:15.909Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 160,
+      "name_ja": "川井赤しそ",
+      "registration_date": "令和7年1月30日",
+      "production_area_text": "岩手県宮古市川井地区(旧川井村)",
+      "prefecture_codes": [
+        "03"
+      ],
+      "producer_group": "岩手県宮古市川井第2地割186番地1川井しそブランド推進協議会公式ページ",
+      "characteristics_ja": "葉の表が緑色で裏が赤紫色という全国的にも類を見ない「片面紫蘇(かためんしそ)」。葉に厚みがあるため、一般的な「しそ」に比べ、葉一枚あたりの重量が1.2～1.8倍で、香りが強い。塩蔵品は、漬物等の強い発色を促し、香りも強いため、「紀州南高梅」の原料として用いられている。また、地域で商品化した「しそジュース」は人気の特産品として定着している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0160/index.html",
+      "fetched_at": "2026-11-16T14:05:17.931Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 161,
+      "name_ja": "泉州水なす",
+      "registration_date": "令和7年1月30日",
+      "production_area_text": "大阪府岸和田市、泉大津市、貝塚市、泉佐野市、和泉市、高石市、泉南市、阪南市、泉北郡忠岡町、泉南郡熊取町、田尻町及び岬町",
+      "prefecture_codes": [
+        "27"
+      ],
+      "producer_group": "東京都千代田区大手町1-3-1全国農業協同組合連合会公式ページ",
+      "characteristics_ja": "絞ると水がしたたり落ちるほど多くの水分を含み、昔は田畑の片隅に植え、炎天下の農作業時にのどの渇きを癒したと言われる。果皮と果肉が柔らかで、ほのかな甘みがあり、あくが少ないのが特徴。 泉州地域を代表するブランド野菜であり、漬物や郷土料理に使用されるなど地域の食文化に定着しており、大阪を代表する土産物・贈答品としても人気。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0161/index.html",
+      "fetched_at": "2026-11-16T14:05:19.948Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 162,
+      "name_ja": "益田アムスメロン",
+      "registration_date": "令和7年1月30日",
+      "production_area_text": "島根県益田市",
+      "prefecture_codes": [
+        "32"
+      ],
+      "producer_group": "島根県益田市中吉田町1000(JAしまね西いわみ地区本部営農センター内)益田アムスメロン振興協議会",
+      "characteristics_ja": "大玉で甘く、果汁が豊富なことに加え、果皮近くまで柔らかく可食部が多いことから、贈答用として人気があるほか、品質も安定しているため市場で高く評価されており、益田といえばアムスといわれるほど地域を代表する名産品となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0162/index.html",
+      "fetched_at": "2026-11-16T14:05:21.948Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 163,
+      "name_ja": "高山きゅうり",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "群馬県吾妻郡高山村",
+      "prefecture_codes": [
+        "10"
+      ],
+      "producer_group": "群馬県吾妻郡高山村大字中山2856－1高山きゅうりの会",
+      "characteristics_ja": "一般的な「きゅうり」の3～4倍と大きく、淡い黄緑色で白くかすれた外観を呈し、青臭さが控えめで、生食ではシャキシャキとした歯ごたえと、炒めても独特の食感とみずみずしさがある。 独特の形態と食味を求め、遠方よりわざわざ買い求めに来る者も多く、さらに近年では、大手流通・宅配業者を通じ全国規模で認知が広がっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0163/index.html",
+      "fetched_at": "2026-11-16T14:05:23.944Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 164,
+      "name_ja": "十勝若牛",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "北海道上川郡清水町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道上川郡清水町南2条1丁目8番地十勝清水町農業協同組合公式ページ",
+      "characteristics_ja": "黒毛和種特有の脂肪交雑由来による柔らかさとは異なり、きめ細かさによる柔らかな肉質で、噛みしめると旨みに富む肉のジューシーさが特徴の赤身牛肉である。 ヘルシーな赤身肉として需要者からの引き合いも強く、一般的なホルスタイン種の牛肉と比較して高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0164/index.html",
+      "fetched_at": "2026-11-16T14:05:25.954Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 165,
+      "name_ja": "京賀茂なす",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "京都府京都市北区、左京区",
+      "prefecture_codes": [
+        "26"
+      ],
+      "producer_group": "京都府京都市北区上賀茂向縄手町66上賀茂特産野菜研究会公式ページ",
+      "characteristics_ja": "正円形でヘタに大きな棘があり、黒光りする紫色の外観を特徴とする大型の丸なすである。肉厚でとろみが強いものの加熱しても煮崩れしないため、地域の伝統料理である「なすの田楽」をはじめ会席料理などでも重宝され、市場や料亭などの実需者からも高く評価されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0165/index.html",
+      "fetched_at": "2026-11-16T14:05:27.975Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 166,
+      "name_ja": "会津地鶏",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "福島県会津地域（会津若松市、喜多方市、南会津郡（南会津町、下郷町、檜枝岐村、只見町）、耶麻郡（北塩原村、西会津町、磐梯町、猪苗代町）、河沼郡（会津坂下町、湯川村、柳津町）、大沼郡（会津美里町、三島町、金山町、昭和村））、福島市",
+      "prefecture_codes": [
+        "07"
+      ],
+      "producer_group": "福島県会津若松市湊町大字赤井字笹山原3会津養鶏協会公式ページ",
+      "characteristics_ja": "肉色は赤みが強く、肉質はきめが細かく弾力があり、うま味成分や食味に関与するアラキドン酸を多く含む。コクと旨みがあり、しっとりとした肉質がどんな料理にも合う食材として県内外の需要者から評価されており、福島県ブランド認証産品に認定されるなど福島を代表するブランド地鶏となっている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0166/index.html",
+      "fetched_at": "2026-11-16T14:05:29.998Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 167,
+      "name_ja": "御膳みそ",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "徳島県",
+      "prefecture_codes": [
+        "36"
+      ],
+      "producer_group": "徳島県徳島市中昭和町一丁目95番地の1徳島県味噌工業協同組合公式ページ",
+      "characteristics_ja": "塩分濃度も高いが米麹の比率が高いことにより甘味も強く、熟成による酸味、渋味、苦味のアクセントを含み、リンゴのような爽やかな香りも有する、深みのある豊かな味わいのみそである。 藩主の御膳に供したため「御膳みそ」と呼ばれ、焼き味噌やおかず味噌としても食されるなど徳島の郷土料理として根付いている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0167/index.html",
+      "fetched_at": "2026-11-16T14:05:32.000Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 168,
+      "name_ja": "枕崎鰹節",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "鹿児島県枕崎市",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県枕崎市立神本町12番地枕崎水産加工業協同組合公式ページ",
+      "characteristics_ja": "300年以上の歴史をもつ伝統食品。贈答用から家庭用まで幅広い需要があり、日本一の生産量を誇る。全国鰹節類品評会では最高賞を数多く受賞しており、日本を代表する鰹節産地として有名。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0168/index.html",
+      "fetched_at": "2026-11-16T14:05:34.043Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 169,
+      "name_ja": "指宿鰹節",
+      "registration_date": "令和7年3月18日",
+      "production_area_text": "鹿児島県指宿市",
+      "prefecture_codes": [
+        "46"
+      ],
+      "producer_group": "鹿児島県指宿市山川新栄町9番地山川水産加工業協同組合公式ページ",
+      "characteristics_ja": "上品な香味と深いコクをもつ最高級品「本枯本節」の生産量は、全国の本枯本節の7割以上を占め、日本三大生産地の1つとして知られている。全国鰹節類品評会で最高賞を数多く受賞。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0169/index.html",
+      "fetched_at": "2026-11-16T14:05:36.049Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 170,
+      "name_ja": "しりうちにら北の華",
+      "registration_date": "令和7年11月17日",
+      "production_area_text": "北海道上磯郡知内町及び木古内町",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道上磯郡知内町字重内66-102知内町ニラ生産組合",
+      "characteristics_ja": "葉色が濃く、葉幅が広く、肉厚で柔らかい。実需者に、食感や、調理しても香りや風味がしっかり残り、甘みが感じられると高く評価されている。棚持ちの良いにらがほぼ周年で出荷されており、市場関係者からの引き合いも強く、東京卸売市場のにらの平均単価より高値で取引され、出荷量も年々増加している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0170/index.html",
+      "fetched_at": "2026-11-16T14:05:38.045Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 171,
+      "name_ja": "宍道湖産ヤマトシジミ",
+      "registration_date": "令和7年11月17日",
+      "production_area_text": "島根県松江市及び出雲市",
+      "prefecture_codes": [
+        "32"
+      ],
+      "producer_group": "島根県松江市袖師町6-9宍道湖漁業協同組合公式ページ",
+      "characteristics_ja": "粒が大きく肉厚で、ミネラルやアミノ酸を豊富に含み、食べて美味しい天然の健康食として需要者から高く評価されている。家庭の食卓や飲食店の定番メニューである郷土料理の「しじみ汁」や「すまし汁」に欠かせない食材で、島根県の味覚を代表する産品である。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0171/index.html",
+      "fetched_at": "2026-11-16T14:05:40.062Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 172,
+      "name_ja": "沖縄黒糖",
+      "registration_date": "令和7年11月17日",
+      "production_area_text": "沖縄県",
+      "prefecture_codes": [
+        "47"
+      ],
+      "producer_group": "沖縄県那覇市古波蔵1-24-27 沖縄畜産振興支援センター1F沖縄県黒砂糖協同組合公式ページ",
+      "characteristics_ja": "ポリフェノール、うま味、ミネラル等の成分を有していることで、ほのかな苦味のある独特の深い味わいを持つ。約400年の歴史を持ち、沖縄の伝統料理「ラフテー」や伝統菓子「ちんびん」、「サーターアンダギー」等に欠かせない調味料として広く浸透しているほか、お茶菓子として日常的に食されるなど、沖縄の食文化を形作っている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0172/index.html",
+      "fetched_at": "2026-11-16T14:05:42.089Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 173,
+      "name_ja": "米良糸巻大根",
+      "registration_date": "令和8年3月25日",
+      "production_area_text": "宮崎県児湯郡西米良村",
+      "prefecture_codes": [
+        "45"
+      ],
+      "producer_group": "宮崎県児湯郡西米良村大字村所1番地1米良糸巻大根の会",
+      "characteristics_ja": "宮崎県児湯郡西米良村で古くから作り継がれてきた在来種の大根であり、紡錘形のずんぐりとした形と、白と赤の地色の根の表皮に赤紫色の糸を巻きつけたような複数の横条線が入る特徴的な外観を有する。肉質が緻密で、調理しても煮崩れしにくく、食感もカブのように柔らかい。糖度は6度前後と一般的に流通している青首大根と比べて2度程度高く、甘味が強い。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0173/index.html",
+      "fetched_at": "2026-11-16T14:05:44.113Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 174,
+      "name_ja": "南関素麺",
+      "registration_date": "令和8年3月25日",
+      "production_area_text": "熊本県玉名郡南関町",
+      "prefecture_codes": [
+        "43"
+      ],
+      "producer_group": "熊本県玉名郡南関町関町1500-1南関町関素麺製造業組合",
+      "characteristics_ja": "江戸時代から生産されていた歴史を持ち、全国的にも珍しい機械を一切使わない「手打ち、手延べ」の伝統的製法によって作られており、その希少性から「幻の素麺」と呼ばれている。のどごしがよく、しっかりとした強いコシのある食感が需要者から高く評価されており、生産量が限られているにもかかわらず、全国から多くの受注を抱えるほどに珍重されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0174/index.html",
+      "fetched_at": "2026-11-16T14:05:46.116Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 175,
+      "name_ja": "北海道米",
+      "registration_date": "令和8年3月25日",
+      "production_area_text": "北海道",
+      "prefecture_codes": [
+        "01"
+      ],
+      "producer_group": "北海道札幌市中央区北4条西1丁目3番地ホクレン農業協同組合連合会",
+      "characteristics_ja": "世界的にも珍しい寒冷地に適した北海道独自の品種は、甘み、柔らかさ、粘りの強弱などが多種多様で幅広い用途やニーズに対応可能となっている。北海道米の食味に対する評価が飛躍的に上がったことで認知度も上昇し、食味だけでなく生産量や安定供給、安全・安心であること等が需要者から高く評価され、日本を代表する米としての地位を確立。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0175/index.html",
+      "fetched_at": "2026-11-16T14:05:48.116Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 176,
+      "name_ja": "淡路島手延べそうめん",
+      "registration_date": "令和8年3月25日",
+      "production_area_text": "兵庫県南あわじ市",
+      "prefecture_codes": [
+        "28"
+      ],
+      "producer_group": "兵庫県南あわじ市福良乙1573番地の3淡路手延素麺協同組合公式ページ",
+      "characteristics_ja": "「淡路島手延べそうめん」は、麺の細さ、のどごしの良さ、コシの強さに加え、その上品な味わいや昔ながらの製法による希少性の高さなどが、そうめん専門店や老舗旅館等から高く評価されている。江戸時代から続けられてきた天日干しの風景は「白糸の芸術」と言われ、島の暮らしの中に息づく冬の風物詩として定着し、人々に親しまれている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0176/index.html",
+      "fetched_at": "2026-11-16T14:05:50.129Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 177,
+      "name_ja": "浜名湖うなぎ",
+      "registration_date": "令和8年7月10日",
+      "production_area_text": "静岡県浜松市、湖西市",
+      "prefecture_codes": [
+        "22"
+      ],
+      "producer_group": "静岡県浜松市中央区馬郡町2465浜名湖養魚漁業協同組合公式ページ",
+      "characteristics_ja": "浜名湖うなぎは、脂のりの良さと柔らかくふっくらとした食感などが評価され、一般的なうなぎと比べ高値で取引されており、浜名湖といえば「うなぎ」と言われるほど、全国的に知名度が高く、観光客にも人気がある。全国に先駆けてうなぎ養殖の産地として発展し、養殖業者のまかない料理「ぼくめし」が郷土料理に昇華するなど独自の食文化が定着。歴史、文化、経済、観光など幅広い分野において重要な役割を果たしている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0177/index.html",
+      "fetched_at": "2026-11-16T14:05:52.124Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 178,
+      "name_ja": "加賀れんこん",
+      "registration_date": "令和8年7月10日",
+      "production_area_text": "石川県金沢市及び河北潟干拓地内",
+      "prefecture_codes": [
+        "17"
+      ],
+      "producer_group": "石川県金沢市松寺町未59-1JA金沢市加賀れんこん部会",
+      "characteristics_ja": "肉厚でデンプン質が多く、すりおろすとつなぎ無しで団子状になるほど粘りがあり、秋から冬にかけて更に粘りが増すため、夏はシャキシャキした食感を、冬はもっちりとした食感を楽しむことができ、郷土料理の「はす蒸し」や「すり流し汁」などに必要不可欠な食材として定着している。食味の良さに加え、新鮮さの証とされる「さび（表皮の黒ずみ）」が多く、日もちが良いことや安定的な供給体制などが市場関係者から高く評価され、一般的なれんこんに比べ高値で取引されている。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0178/index.html",
+      "fetched_at": "2026-11-16T14:05:53.818Z"
+    },
+    {
+      "source": "maff_gi",
+      "authority": "農林水産省 (MAFF)",
+      "registration_number": 179,
+      "name_ja": "日本茶",
+      "registration_date": "令和8年7月10日",
+      "production_area_text": "日本国",
+      "prefecture_codes": [],
+      "producer_group": "東京都港区東新橋2-8-5公益社団法人 日本茶業中央会公式ページ",
+      "characteristics_ja": "日本産の茶葉を原料とし、日本国内で加工した「茶」。まろやかな味わいとさわやかな渋み、豊かな香りや綺麗な水色（すいしょく）が需要者から高く評価されている。茶道を確立させ、和食や和菓子などとの相性の良さから日常的な喫茶習慣としても浸透。国内のみならず海外でも人気を博している。",
+      "detail_url": "https://www.maff.go.jp/j/shokusan/gi_act/register/0179/index.html",
+      "fetched_at": "2026-11-16T14:05:55.836Z"
+    }
+  ],
+  "fetched_at": "2026-11-16T14:05:57.337Z",
+  "total": 175
+}
