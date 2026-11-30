@@ -112,3 +112,13 @@ create table restaurant_like(
 );
 
 create sequence restaurant_like_seq;
+
+select * from travel_info where info_content_ko is not null;
+-- 지역, 제목, 해설
+
+select * from restaurant;
+-- bigArea, smallArea, img, 이름, 장소, 시간, 전화, 설명
+select * from event;
+-- bigArea, smallArea, img, 이름, 장소, 이벤트 기간, 설명
+select * from product;
+-- bigArea, smallArea, img, 이름, 가격, 설명

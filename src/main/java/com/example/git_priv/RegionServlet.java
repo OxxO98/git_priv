@@ -34,8 +34,35 @@ public class RegionServlet extends HttpServlet {
         res.setCharacterEncoding("UTF-8");
 
         Map<String, String> params = new HashMap<>();
-        params.put("region", req.getParameter("sel_region"));
-        List<TravelInfo_DTO> ret = ss.selectList("query.getRegionInfo", params);
+        String sel_region = req.getParameter("sel_region");
+        params.put("region", sel_region);
+
+        String keyword = req.getParameter("keyword");
+        String sel_type = req.getParameter("sel_type");
+        List<TravelInfo_DTO> ret = null;
+        if (keyword == null && sel_type == null ) {
+            ret = ss.selectList("query.getRegionInfo", params);
+        } else {
+            if( sel_type == null ){
+                params.put("keyword", keyword);
+                if (sel_region.equals("all")) {
+                    ret = ss.selectList("query.searchByKeyword", params);
+                } else {
+                    ret = ss.selectList("query.searchByKeywordRegion", params);
+                }
+            }
+            else{
+                if(sel_type.equals("event")){
+                    ret = ss.selectList("query.searchEvent", params);
+                }
+                else if(sel_type.equals("product")){
+                    ret = ss.selectList("query.searchProduct", params);
+                }
+                else{
+                    ret = ss.selectList("query.searchRestaurant", params);
+                }
+            }
+        }
 
         req.setAttribute("region", region);
         req.setAttribute("selected_region", req.getParameter("sel_region"));

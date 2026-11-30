@@ -13,11 +13,18 @@
 <form action="region" method="post">
     <label for="sel_region">지역 선택:</label>
     <select id="sel_region" name="sel_region">
-        <option value="">-- 선택하세요 --</option>
+        <option value="all">-- 선택하세요 --</option>
         <c:forEach items="${region}" var="r">
             <option value="${r.info_region}" ${selected_region eq r.info_region ? 'selected' : ''}>${r.info_region} | ${r.info_region_ko}</option>
         </c:forEach>
     </select>
+    <select id="sel_type">
+        <option value="all">-- 선택하세요 --</option>
+        <option value="event">Event</option>
+        <option value="product">Product</option>
+        <option value="restaurant">Restaurant</option>
+    </select>
+    <input name="keyword"/>
     <button>조회</button>
 </form>
 
@@ -26,6 +33,7 @@
     <thead style="position : sticky; top:0">
     <tr>
         <th>no</th>
+        <th>지역</th>
         <th>제목</th>
         <th>글자수</th>
         <th>번역</th>
@@ -35,6 +43,7 @@
     <c:forEach items="${ret}" var="r">
         <tr>
             <td>${r.info_no}</td>
+            <td>${r.info_region}</td>
             <td onclick="openModal(${r.info_no})">${r.info_title}</td>
             <td>${r.info_content.length()}</td>
             <td>

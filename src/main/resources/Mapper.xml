@@ -27,10 +27,46 @@
         where info_no = #{no}
     </update>
 
-    <select id="searchByKeywordRegion">
+    <select id="searchByKeywordRegion" resultType="com.example.git_priv.TravelInfo_DTO">
         select *
         from travel_info
-        where info_region like
+        where (info_content like '%'||#{keyword}||'%' OR info_title like '%'||#{keyword}||'%')
             and info_region like '%'||#{region}||'%'
+    </select>
+
+    <select id="searchByKeyword" resultType="com.example.git_priv.TravelInfo_DTO">
+        select *
+        from travel_info
+        where (info_content like '%'||#{keyword}||'%' OR info_title like '%'||#{keyword}||'%')
+    </select>
+
+    <select id="searchEvent" resultType="com.example.git_priv.TravelInfo_DTO">
+        select *
+        from travel_info
+        where (info_content like '%'||イベント||'%' OR info_title like '%'||イベント||'%')
+            OR (info_content like '%'||祭り||'%' OR info_title like '%'||祭り||'%')
+            OR (info_content like '%'||花火大会||'%' OR info_title like '%'||花火大会||'%')
+            OR (info_content like '%'||イルミネーション||'%' OR info_title like '%'||イルミネーション||'%')
+            OR (info_content like '%'||季節行事||'%' OR info_title like '%'||季節行事||'%')
+    </select>
+
+    <select id="searchProduct" resultType="com.example.git_priv.TravelInfo_DTO">
+        select *
+        from travel_info
+        where (info_content like '%'||特産品||'%' OR info_title like '%'||特産品||'%')
+        OR (info_content like '%'||名産品||'%' OR info_title like '%'||名産品||'%')
+        OR (info_content like '%'||お土産||'%' OR info_title like '%'||お土産||'%')
+        OR (info_content like '%'||名物||'%' OR info_title like '%'||名物||'%')
+        OR (info_content like '%'||地場産品||'%' OR info_title like '%'||地場産品||'%')
+    </select>
+
+    <select id="searchRestaurant" resultType="com.example.git_priv.TravelInfo_DTO">
+        select *
+        from travel_info
+        where (info_content like '%'||飲食店||'%' OR info_title like '%'||飲食店||'%')
+        OR (info_content like '%'||レストラン||'%' OR info_title like '%'||レストラン||'%')
+        OR (info_content like '%'||郷土料理||'%' OR info_title like '%'||郷土料理||'%')
+        OR (info_content like '%'||グルメ||'%' OR info_title like '%'||グルメ||'%')
+        OR (info_content like '%'||ご当地グルメ||'%' OR info_title like '%'||ご当地グルメ||'%')
     </select>
 </mapper>
